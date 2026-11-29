@@ -1,0 +1,12 @@
+<!-- wp:paragraph -->
+<p>　当施設様におきましては、サークル創設時から活動をさせていただいており、今回で５年連続５回目の活動となり、馴染みの方々の元気なお姿等を拝見できとても嬉しかったです。<br>
+　また、来年のリクエスト曲(荒城の月、この木なんの木)までいただくなど、「デイサービス心和」の皆様と、とても楽しいひと時を一緒に過ごさせていただきました。ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000070425,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20250921_01.png" alt="" class="wp-image-1000070425"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>「デイサービス心和」関係者の皆々様方、本当にありがとうございました。</p>
+<!-- /wp:paragraph -->

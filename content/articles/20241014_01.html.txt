@@ -1,0 +1,23 @@
+<!-- wp:paragraph -->
+<p>　今年８回目となります、ボランティア活動が決定致しました</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　今回は、「小川幼稚園」様で口笛演奏によるボランティア活動をさせていただけることとなりました。「小川幼稚園」の皆様に楽しいひと時をお届けできたら幸いです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>＜概要＞<br>
+活動場所：小川幼稚園（町田市小川1-18-1）<br>
+活動日時：2024.11.08(金)10:30～11:30<br>
+活動内容：「童謡」と「アニメソング」をメインに口部演奏をさせていただきます。<br>
+活動主旨：口笛演奏で皆様に楽しいひと時をお届けする(したい)こと。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000060322,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20241014_01.png" alt="" class="wp-image-1000060322"/></figure>
+<!-- /wp:image -->

@@ -1,0 +1,15 @@
+<!-- wp:paragraph -->
+<p>本日、カワセミツイートの練習会に、なんと口笛世界チャンピオンの青柳呂武プロが遊びに来てくださいました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>カワセミツイートの演奏を聴いて、色々とアドバイスを頂き、また、何と３曲も演奏して聴かせてくださいました。とても勉強になりました。ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000040220,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20230611_01.png" alt="" class="wp-image-1000040220"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>青柳プロ、今日は本当にありがとうございました。また機会がございましたら、当サークルに遊びに来て頂けたら幸いです。</p>
+<!-- /wp:paragraph -->

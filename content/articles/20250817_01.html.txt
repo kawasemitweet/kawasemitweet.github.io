@@ -1,0 +1,13 @@
+<!-- wp:paragraph -->
+<p>　今日は、曇り空ではありましたが、それでも30度以上の真夏日の中、老人ホーム「ツクイ･サンシャイン町田西館」様にて口笛演奏をさせていただきました。<br>
+　５回公演の予定でしたが、施設様側のご都合により急遽４回公演となりましたが、お盆休み最終日とあって、ご入居者のご家族の方々にもご観覧頂き、４回公演中、２公演でアンコールをいただくなど、外の気温以上に熱く盛り上がりました。<br>
+　「ツクイ･サンシャイン町田西館」の皆さまと一緒に、楽しいひと時を過ごさせていただくことができました。ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000070406,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20250817_01.png" alt="" class="wp-image-1000070406"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>「ツクイ･サンシャイン町田西館」関係各位の皆々様方、本日は本当にありがとうございました。</p>
+<!-- /wp:paragraph -->

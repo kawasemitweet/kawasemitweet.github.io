@@ -1,0 +1,76 @@
+<!-- wp:paragraph -->
+<p>　口笛愛好家団体「高橋一眞と愉快な仲間たち」による口笛モニュメント完成記念式典が行われ、カワセミツイートメンバーも参加させていただきました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　10月30日(土)は、好天の中、13時からリハーサルが行われ、31日(日)は、悪天候の中、11時から地元関係者の方々を招いて口笛モニュメント完成記念式典を行い、そして午後からは雨が止んだ中、口笛コンサートを行いました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>総勢100名からなる関係者の皆様、この記念すべき日が滞りなく無事に終えられまして、本当におめでとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>また、私達も一生に残る体験･経験をさせていただき、心より感謝申し上げます。ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:html -->
+<div class="ownd-link-card"><a href="https://www.sannichi.co.jp/article/2021/10/31/80368115?g=ca_l_local" target="_blank" rel="noopener"><img src="https://cdn-img.sannichi.co.jp/img/article/WB/2021/10/31/000/80368115/155833968613.JPG" alt="" width="120" height="120" style="max-width:100%;height:auto"><strong>石和温泉に口笛の石碑 なぜ | さんにちEye 山梨日日新聞電子版</strong><p>首都圏を中心に活動する口笛愛好家団体「高橋一眞と愉快な仲間たち」（高橋一眞代表）は３１日、笛吹市の石和温泉駅前公園に、口笛をＰＲする石碑…</p><p>www.sannichi.co.jp</p></a></div>
+<!-- /wp:html -->
+
+<!-- wp:image {"id":1000010071,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20211101_02.jpg" alt="" class="wp-image-1000010071"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p><span style="text-decoration:underline">山梨日日新聞社に取り上げていただきました。</span><br>
+</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:image {"id":1000010072,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20211101_03.jpg" alt="" class="wp-image-1000010072"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p><span style="text-decoration:underline">10月30日　リハーサル風景</span></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:image {"id":1000010073,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20211101_04.jpg" alt="" class="wp-image-1000010073"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p><span style="text-decoration:underline">10月31日　口笛モニュメント記念式典風景</span></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:image {"id":1000010074,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20211101_05.jpg" alt="" class="wp-image-1000010074"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p><span style="text-decoration:underline">10月31日　口笛コンサート風景</span></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>※口笛モニュメント(口笛記念碑)の側面にはカワセミツイート代表者の名前も刻んでいただいております。</p>
+<!-- /wp:paragraph -->

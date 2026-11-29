@@ -1,0 +1,17 @@
+<!-- wp:paragraph -->
+<p>3年ぶりに日本(川崎市)で開催されます口笛世界大会(WWC)の予選を見事突破し、本選大会(10/7～10/9)出場権を獲得致しました！<br>
+</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000020132,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20220709_01.jpg" alt="" class="wp-image-1000020132"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>メンバー一丸となって頑張りますので、皆様、応援、宜しくお願い致します。<br>
+</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>口笛世界大会(WWC)リンク先：<a href="https://whistling.jp/">https://whistling.jp/</a></p>
+<!-- /wp:paragraph -->

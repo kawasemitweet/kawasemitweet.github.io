@@ -1,0 +1,15 @@
+<!-- wp:paragraph -->
+<p>　本日、少し肌寒いですが、風もなく穏やかな天候に恵まれ、沢山の方々が市役所にご来場いただき、議場にて口笛演奏を聴いていただきました。とても楽しいひと時を皆様とご一緒することができました。ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000060338,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20241130_01.png" alt="" class="wp-image-1000060338"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000060339,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20241130_02.png" alt="" class="wp-image-1000060339"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>　議場での口笛コンサートは多分、史上初ではないでしょうか。大変貴重な経験をさせていただきました。まちカフェ！実行委員会様、町田市市民部市民協働推進課様、マチ―ダ楽団様、ご来場いただきました皆様、関係各位の皆々様、本当にありがとうございました。</p>
+<!-- /wp:paragraph -->

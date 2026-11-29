@@ -1,0 +1,34 @@
+<!-- wp:image {"id":1000050275,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20240405_01.jpg" alt="" class="wp-image-1000050275"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>　子供の日(5/5)の口笛コンサートにゲストと致しまして、下記の４組の方々が出演していただけることとなりました。ありがとうございます。 </p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>・海老原様　　：2022年世界大会個人の部３位<br>
+・ことリップ様：早稲田大学公認口笛アンサンブルサークル<br>
+・まうふる様　：慶應義塾大学公認学生団体口笛サークル<br>
+・Sifle様　　　&nbsp; ：京都大学口笛サークル</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>【チケット入手先】<a href="https://kawasemitweet2024.peatix.com/" target="_blank"><br>
+https://kawasemitweet2024.peatix.com/</a>　　※チケット代：全席無料。<br>
+<br>
+【クラウドファンディング】<a href="https://camp-fire.jp/projects/view/746467" target="_blank"><br>
+https://camp-fire.jp/projects/view/746467</a><br>
+<br>
+【サークルメンバー募集】<a href="https://activo.jp/articles/86567" target="_blank"><br>
+https://activo.jp/articles/86567</a><a href="https://jmty.jp/tokyo/com-npo/article-z9cwn"><br>
+https://jmty.jp/tokyo/com-npo/article-z9cwn</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
