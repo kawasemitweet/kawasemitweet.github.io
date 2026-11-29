@@ -1,0 +1,16 @@
+<!-- wp:paragraph -->
+<p>　今日は、12月だとは思えないぐらいのポカポカ陽気の中、ほうとうを鱈腹ご馳走になり、その後は、紅葉を背に口笛演奏をさせていただき、１００人を超える沢山の方々とご一緒に楽しいひと時を過ごさせていただきました。<br>
+　皆様の元気一杯の歌声に、私達もとても元気をいただきました。ありがとございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000060342,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20241206_01.png" alt="" class="wp-image-1000060342"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000060343,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20241206_02.png" alt="" class="wp-image-1000060343"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>「相原地区社会福祉協議会」および「特別養護老人ホーム椿」関係各位の皆々様方、本日は本当にありがとうございました。</p>
+<!-- /wp:paragraph -->

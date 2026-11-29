@@ -1,0 +1,15 @@
+<!-- wp:paragraph -->
+<p>クラウドファンディングが終了致しました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>ご支援いただきありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>ご支援いただきました資金につきましては、野外口笛ライブ開催に必要な音響設備等を購入し、地域住民・子供達と交流を図らせていただきます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000000044,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20210402_01.jpg" alt="" class="wp-image-1000000044"/></figure>
+<!-- /wp:image -->

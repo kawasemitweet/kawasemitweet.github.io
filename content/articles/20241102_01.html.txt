@@ -1,0 +1,15 @@
+<!-- wp:paragraph -->
+<p>本日は、児童発達支援サービス「ウィズユー町田中町」様にて口笛演奏をさせていただきました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　小雨が降り続く、少し肌寒い1日でしたが、みんな元気一杯で、とても楽しいひと時をご一緒させていただきました。ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000060324,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20241102_01.png" alt="" class="wp-image-1000060324"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>「ウィズユー町田中町」関係者の皆々様方、本当にありがとうございました。</p>
+<!-- /wp:paragraph -->

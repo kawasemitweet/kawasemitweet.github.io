@@ -1,0 +1,26 @@
+<!-- wp:paragraph -->
+<p>　今年もカワセミツイートがいつもお世話になっております、「香港厨房 風香園 町田店」様の店舗内2か所に5/6のコンサートのポスターを掲示して頂きました。いつも応援・ご協力頂きありがとうございます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000060366,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20250323_01.png" alt="" class="wp-image-1000060366"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>【チケット入手先】<a href="https://kawasemitweet2025.peatix.com/" target="_blank"><br>
+https://kawasemitweet2025.peatix.com/</a>　※チケット代：全席無料。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>【サークルメンバー募集　※町田在住or町田在勤者】<a href="https://activo.jp/articles/86567" target="_blank"><br>
+https://activo.jp/articles/86567</a><a href="https://jmty.jp/tokyo/com-npo/article-z9cwn" target="_blank"><br>
+https://jmty.jp/tokyo/com-npo/article-z9cwn</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->

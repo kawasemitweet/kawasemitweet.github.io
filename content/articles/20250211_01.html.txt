@@ -1,0 +1,15 @@
+<!-- wp:paragraph -->
+<p>　今日は、好天ではありましたが、それでも2月中旬らしく、とても寒さ厳しい中、「ケアパートナー町田南」様にて口笛演奏をさせていただきました。&nbsp;</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　そんな寒さを吹き飛ばすように、皆様、元気一杯に歌っていただき、一緒に楽しいひと時を過ごさせていただくことができました。ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000060358,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20250211_01.png" alt="" class="wp-image-1000060358"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>「ケアパートナー町田南」関係者の皆々様方、本日は本当にありがとうございました。</p>
+<!-- /wp:paragraph -->

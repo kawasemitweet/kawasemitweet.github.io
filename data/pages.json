@@ -1,0 +1,42 @@
+[
+  {
+    "filename": "goods-shop.html",
+    "title": "グッズショップ",
+    "contentFile": "pages/goods-shop.html.txt"
+  },
+  {
+    "filename": "forms.html",
+    "title": "各種様式",
+    "contentFile": "pages/forms.html.txt"
+  },
+  {
+    "filename": "links.html",
+    "title": "ﾘﾝｸ",
+    "contentFile": "pages/links.html.txt"
+  },
+  {
+    "filename": "organizer.html",
+    "title": "運営者情報",
+    "contentFile": "pages/organizer.html.txt"
+  },
+  {
+    "filename": "request.html",
+    "title": "依頼",
+    "contentFile": "pages/request.html.txt"
+  },
+  {
+    "filename": "schedule.html",
+    "title": "予定",
+    "contentFile": "pages/schedule.html.txt"
+  },
+  {
+    "filename": "activities.html",
+    "title": "活動(例)",
+    "contentFile": "pages/activities.html.txt"
+  },
+  {
+    "filename": "profile.html",
+    "title": "詳細",
+    "contentFile": "pages/profile.html.txt"
+  }
+]

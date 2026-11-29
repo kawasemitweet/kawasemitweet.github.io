@@ -1,0 +1,28 @@
+<!-- wp:paragraph -->
+<p>　今日は、町田市認可保育所「町田プチ・クレイシュ」様にて口笛演奏をさせていただきました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　本日は、町田市も35度を超える猛暑日となりましたが、それにも負けない園児達のパワーを頂戴しました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　一緒に元気一杯に園児たちにも歌っていただき、とても楽しいひと時を過ごさせていただくことができました。ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000040225,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20230711_01.png" alt="" class="wp-image-1000040225"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000040226,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20230711_02.png" alt="" class="wp-image-1000040226"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000040227,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20230711_03.png" alt="" class="wp-image-1000040227"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>「町田プチ・クレイシュ」園長先生はじめ関係者の皆々様方、本日はありがとうございました。<br>
+</p>
+<!-- /wp:paragraph -->

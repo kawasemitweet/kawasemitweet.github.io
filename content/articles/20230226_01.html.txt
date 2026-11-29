@@ -1,0 +1,20 @@
+<!-- wp:paragraph -->
+<p>　今日は、まだ2月にも関わらず、春を感じさせるポカポカ陽気の中、「パナソニックエイジフリーケアセンター町田・デイサービス」様にて口笛演奏をさせていただきました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　初めてにも関わらず、皆様、温かく迎え入れていただき、最後にはアンコールまでいただき、とても楽しいひと時を一緒に過ごさせていただくことができました。ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000030184,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20230226_01.png" alt="" class="wp-image-1000030184"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>　「パナソニックエイジフリーケアセンター町田・デイサービス」関係者の皆々様方、本当にありがとうございました。<br>
+</p>
+<!-- /wp:paragraph -->

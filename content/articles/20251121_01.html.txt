@@ -1,0 +1,18 @@
+<!-- wp:paragraph -->
+<p>　12/20(土)東京都立成瀬高等学校　成瀬活性化プロジェクトチーム主催の「成瀬フェスティバル」に出演させていただくこととなりました。<br>
+　成瀬高校の皆様と一緒に成瀬地区を盛り上げ、まちの活性化の一助になれれば幸いです。<br>
+　お時間許されます方は、どうぞ足を運んでくださいませ。<br>
+</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>＜概要＞<br>
+場所：成瀬駅前広場（町田市南成瀬１－２－１）<br>
+日時：2025.12.20(土)11:25～11:55<br>
+内容：「Xmasソング」「アニメソング」をメインに口部演奏させていただきます。<br>
+主旨：口笛演奏で皆様に楽しいひと時をお届けする(したい)こと。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000080442,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20251121_01.jpg" alt="" class="wp-image-1000080442"/></figure>
+<!-- /wp:image -->

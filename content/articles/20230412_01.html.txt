@@ -1,0 +1,15 @@
+<!-- wp:paragraph -->
+<p>　カワセミツイートがいつもお世話になっております、「香港厨房 風香園 町田店」様の店舗内2か所に5/5子供の日コンサートのポスターを掲示して頂きました。いつも応援・ご協力頂きありがとうございます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000030196,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20230412_01.jpg" alt="" class="wp-image-1000030196"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000030197,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20230412_02.jpg" alt="" class="wp-image-1000030197"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000030198,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20230412_03.jpg" alt="" class="wp-image-1000030198"/></figure>
+<!-- /wp:image -->

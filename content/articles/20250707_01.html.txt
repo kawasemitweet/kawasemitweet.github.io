@@ -1,0 +1,36 @@
+<!-- wp:paragraph -->
+<p>防災士監修、口笛サークルによる、口笛サークルならではの『楽しく学べる防災教室』<br>
+</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>第１回、第２回と大変好評をいただきありがとうございました。<br>
+好評につき、第３回を開催させていただきます。<br>
+地震等の災害時に役立つ防災スキルを身につけていただきます。<br>
+受講をご希望の方は、下記よりお申込みください。参加費は無料です。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000070394,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20250707_01.png" alt="" class="wp-image-1000070394"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p><strong>＜日時＞</strong><br>
+2025年8月11日(月・祝)　13:30～15:30（120分）※受付13:00～<br>
+<strong>＜場所＞</strong><br>
+忠生中央町内会館（町田市忠生３－６－３）<br>
+<strong>＜主催＞</strong><br>
+町田ボランティアサークル「カワセミツイート」<br>
+<strong>＜協力＞</strong><br>
+・町田市地域活動サポートオフィス<br>
+・ふれあいサロンてとて<br>
+・忠生中央町内会<br>
+<strong>＜その他＞</strong><br>
+・メディア(イッツコム)の取材がございます。<br>
+・まちだ地域まるごとキャンパスで学生達がサポーターを務めて下さいます。<br>
+<strong>＜申込先＞</strong>　<a href="https://kawasemitweet-bousai-school.peatix.com" target="_blank">https://kawasemitweet-bousai-school.peatix.com</a></p>
+<!-- /wp:paragraph -->
