@@ -1,0 +1,27 @@
+<!-- wp:image {"id":1000080477,"sizeSlug":"large","align":"center"} -->
+<figure class="wp-block-image aligncenter size-large"><img src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/865468/1683695e1970a645ec5919ff4673fa60_5920a05d687a534c653c6826d81f49ee.png" alt="" class="wp-image-1000080477"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>社会福祉法人 町田市社会福祉協議会 町田ボランティアセンターに、団体登録(登録No.111)、また町田市生涯学習ボランティアバンクに、団体登録(登録No.171)している町田口笛ボランティアサークル「カワセミツイート」です。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>メンバーは、2026年5月時点で18人です。20代～80代までの老若男女(男9、女9)と幅広い層で形成されています。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>本サークルは、代表者が町田市在住で2019年8月にアメリカ ロサンゼルスで開催されました国際口笛音楽フェスティバル(MMW2019)本選大会出場経験者で、2024年口笛世界大会合奏部門では準優勝する等、本格的な口笛演奏サークルです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　代表　Matt Kei(ﾏｯﾄ･ｹｲ)</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000080478,"sizeSlug":"large","align":"center"} -->
+<figure class="wp-block-image aligncenter size-large"><img src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/865468/fb255a417e4e0f9faeddf1cfd65cf3b6_825a0f420a4e29315a33edf63bc07f9a.png" alt="" class="wp-image-1000080478"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000080479,"sizeSlug":"large","align":"center"} -->
+<figure class="wp-block-image aligncenter size-large"><img src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/865468/f96c24c840c154a9b8ca22ac8a0e5131_57c46a2bd50db4fae34423e1540f896d.png" alt="" class="wp-image-1000080479"/></figure>
+<!-- /wp:image -->

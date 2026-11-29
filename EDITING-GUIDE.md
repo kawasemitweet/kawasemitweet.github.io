@@ -2,6 +2,8 @@
 
 パソコンに専用ソフトを入れず、GitHubの画面から文章を変更する手順です。
 
+**間違えて変更しても、元に戻せるので安心してください。** 公開前なら変更の提案を閉じ、公開後なら「Revert」で変更前の状態に戻せます。具体的な操作は、このページ下の「間違えて変更したときに元へ戻す」をご覧ください。迷ったときは、そこで操作を止めて相談してください。
+
 ## 公開される情報に注意
 
 このサイトはGitHubの無料プランで公開するため、サイトの表示内容だけでなく、元になるファイルも誰でも見られる状態になります。文章や画像のほか、HTMLなどのファイルも公開されます。[GitHub Pagesは無料プランでは公開リポジトリで利用する必要があります](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site)。
@@ -10,20 +12,21 @@
 
 ## 1. 直したい内容に合わせてファイルを開く
 
-下のリンクを押すと、GitHub上の該当ファイルが開きます。
+下のリンクを押すと、GitHub上のファイル一覧または該当ファイルが開きます。
 
-- [活動記録の記事](https://github.com/kawasemitweet/kawasemitweet.github.io/blob/main/data/posts.json)
-- [固定ページ（グッズショップ・リンク・詳細など）](https://github.com/kawasemitweet/kawasemitweet.github.io/blob/main/data/pages.json)
+- [活動記録の記事一覧（タイトル・日付・本文ファイル名）](https://github.com/kawasemitweet/kawasemitweet.github.io/blob/main/data/posts.json)
+- [活動記録の記事本文](https://github.com/kawasemitweet/kawasemitweet.github.io/tree/main/content/articles)
+- [固定ページの本文（グッズショップ・リンク・詳細など）](https://github.com/kawasemitweet/kawasemitweet.github.io/tree/main/content/pages)
 - [トップページの紹介文](https://github.com/kawasemitweet/kawasemitweet.github.io/blob/main/templates/home.html)
 
-固定ページのファイルが開いたら、ページ名を目印に探します。記事の場合は、記事タイトルか日付を目印にします。ブラウザのページ内検索は`Ctrl+F`で開けます。
+固定ページは、本文の一覧からページ名に合うファイルを開きます。記事は、まず「活動記録の記事一覧」を開いて`Ctrl+F`で記事タイトルを探し、その記事の`contentFile`に書かれた名前を「活動記録の記事本文」の一覧から開きます。本文ファイル名は日付で始まります。
 
 ## 2. 文章を書き換える
 
 1. 開いた画面の右上にある鉛筆のマーク（「Edit this file」）を押します。
 2. 編集画面で`Ctrl+F`を押し、直したい文章を探します。
-3. 文章の部分だけを書き換えます。例えば、`<p>変更前の案内</p>`の「変更前の案内」だけを直し、前後の`<p>`と`</p>`は残します。
-4. 編集が終わったら画面を下へ移動し、「Commit changes...」（変更を保存）を押します。画面が日本語表示の場合は、同じ意味のボタンを押してください。
+3. HTML本文ファイルで、文章の部分だけを書き換えます。例えば、`<p>変更前の案内</p>`の「変更前の案内」だけを直し、前後の`<p>`と`</p>`は残します。
+4. 編集が終わったら画面上の「Commit changes...」（変更を保存）を押します。画面が日本語表示の場合は、同じ意味のボタンを押してください。
 
 ## 3. 変更を確認して公開する
 
@@ -59,9 +62,9 @@ GitHub画面の操作については[GitHub公式の編集ガイド](https://doc
 
 「Revert」が見つからない場合や、押した後にエラーが出た場合は、そこで止めてサイト管理者に相談してください。[GitHub公式の取り消し手順](https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/reverting-a-pull-request)も参照できます。
 
-## GitHub Copilotに文章を相談する
+## AIに相談する
 
-Copilotの個人向け無料プランでも、GitHub上のチャットで質問できます。無料利用には月ごとの上限があり、使い切ると次の利用枠が更新されるまで待つ必要があります。[GitHubのCopilotプラン](https://docs.github.com/en/copilot/get-started/plans)を参照してください。
+無料利用には月ごとの上限がありますが、GitHub上のチャットでAIに質問ができます。
 
 この手順書だけでは分からないときは、ファイルを開いた画面の右上にあるCopilotアイコンを押します。見つからない場合は[Copilotのページ](https://github.com/copilot)を開き、チャット欄に質問を入力します。例えば、次のように聞けます。
 

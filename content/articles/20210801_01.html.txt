@@ -1,0 +1,15 @@
+<!-- wp:paragraph -->
+<p>当日(7/25)は天気にも恵まれ快晴の中、相模原公園内のイベント広場にて口笛練習会を行ってきました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>暑い中、行楽でお越しの家族連れの方や犬の散歩をされておられる方々が足を止めて聴いていただき、演奏を楽しんで下さいました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000000055,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20210801_01.jpg" alt="" class="wp-image-1000000055"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>コロナ禍の中、神奈川県公園協会及び相模原公園管理事務所関係各位の皆々様方、近隣住民や相模原市及び他府県からお越しの皆々様方、本当にありがとうございました。<br></p>
+<!-- /wp:paragraph -->

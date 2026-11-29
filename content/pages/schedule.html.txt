@@ -1,0 +1,23 @@
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">＜イベント＞</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>・10/12 　ボランティア活動（放課後ディ/児童発達支援）<br>・11/07 　ボランティア活動（デイサービス）<br>・12/06 　ボランティア活動（老人ホーム）<br>・12/20 　ボランティア活動（デイサービス）</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　　　　　　　　　　　　　　　　　　　　　　　※2026.10.4時点での予定</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading"><strong>＜練習会＞</strong></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>・各クラス月1回程度（週末に不定期で実施中）</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>※クラス　：レベル•志向性により２クラス(上級•音楽性重視、初中級•愉しみ重視)分け。<br>※練習会場：町田市民フォーラム（<a href="https://www.city.machida.tokyo.jp/kurashi/community/shimin/com/com14.html" target="_blank" style="text-align: inherit; letter-spacing: 0.2px;">場所</a>）</p>
+<!-- /wp:paragraph -->

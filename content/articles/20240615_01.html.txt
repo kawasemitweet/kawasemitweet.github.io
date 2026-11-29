@@ -1,0 +1,15 @@
+<!-- wp:paragraph -->
+<p>　今日は、30度を超える真夏日の陽気の中、「ケアパートナー町田南」様にて口笛演奏をさせていただきました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　小さなお子様(スタッフの娘さん？施設のお孫さん？)達もお越しいただき、子どもからお年寄りまでみんなで、一緒に楽しいひと時を過ごさせていただくことができました。ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000050296,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20240615_01.png" alt="" class="wp-image-1000050296"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>「ケアパートナー町田南」関係者の皆々様方、本日は本当にありがとうございました。<br></p>
+<!-- /wp:paragraph -->

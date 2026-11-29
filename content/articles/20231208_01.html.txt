@@ -1,0 +1,23 @@
+<!-- wp:paragraph -->
+<p>　恒例(4回目)となりました、多摩センター 三角広場「野外ステージ」でのクリスマスコンサートを、12月16日(土)11時00分～14時00分において、開催致します。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　是非、お時間が許されましたらお越しいただき、一緒に楽しんでいただけましたら幸いです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000040251,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20231208_01.png" alt="" class="wp-image-1000040251"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>＜開催の主旨＞<br>　多摩市管理下の屋外施設(多摩センター三角広場)をお借りして、市内外の方達と、口笛演奏を通じて交流を図り、街の活性化に寄与する。<br></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>＜応援店舗様＞<br>　カワセミツイートがいつもお世話になっております、「香港厨房 風香園 町田店」様の店舗内2か所にコンサートのポスターを掲示して頂いております。いつも応援頂きありがとうございます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000040252,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20231208_02.png" alt="" class="wp-image-1000040252"/></figure>
+<!-- /wp:image -->

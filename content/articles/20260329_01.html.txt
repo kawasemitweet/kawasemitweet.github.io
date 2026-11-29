@@ -1,0 +1,11 @@
+<!-- wp:paragraph -->
+<p>　成瀬高校活性化プロジェクトチームの皆様より、お礼状を頂戴しました。<br>　お礼状を拝読させていただき、成瀬高校周辺の「地域活性・地域交流」活動のお役に立てていたことを知り、熱いものがこみ上げてきて、お手伝いをさせていただいて本当に良かったと実感致しました。<br>　今後のボランティア活動の励みになります。ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>・当日の活動(成瀬フェスティバル)模様は、下記のiTSCOM様ユーチューブチャンネルよりご覧になれます。<br><a href="https://www.youtube.com/watch?v=h1eoaUOP6Vk" target="_blank">https://www.youtube.com/watch?v=h1eoaUOP6Vk</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000080451,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20260329_01.jpg" alt="" class="wp-image-1000080451"/></figure>
+<!-- /wp:image -->

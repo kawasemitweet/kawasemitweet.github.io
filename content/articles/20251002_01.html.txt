@@ -1,0 +1,11 @@
+<!-- wp:paragraph -->
+<p>　10/4宮ケ瀬での口笛演奏会にて、地元CATV(J-COM様)の取材を受ける事となりました。また、J:COMチャンネル(11ch)で放送して頂ける予定です。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>番組名：ジモトトピックス（デジタル11ch）<br>放送日時：10/11、10/12　11:00～/17:00～/20:30～<br>リンク先：<a href="https://c.myjcom.jp/jch/east_02/regular/jimotopi_kawasaki_kanagawakenou.html?utm_source=jimotopi_lp&amp;utm_medium=jimotopi_link&amp;utm_campaign=jimotopi_kawasaki_kanagawakenou&amp;_gl=1*eeenkv*_ga*Nzg1NDkxMTAuMTc1ODIwMTI4Mg..*_ga_M2C1LKVVN8*czE3NTkzOTY5NzgkbzIkZzEkdDE3NTkzOTg1NTkkajYwJGwwJGgw*_fplc*bUdTWUs2WjJ4bjl4aThFQ2h6UTVPMVdHJTJCUmJ4Q3I3UXU4Wk9lODl5bFhZdk50bE9LQkpvaUJIbG5QaDJoS1FwVmZrb3BvRktac2xkODF6SFEybW1EdjVyVGM3WThqR1hsM0thJTJCbGV0RUg1cFglMkZlZTEyNkt2bVpMazAxUGpRJTNEJTNE" target="_blank">J-COMジモトトピックス</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000070427,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20251002_01.png" alt="" class="wp-image-1000070427"/></figure>
+<!-- /wp:image -->

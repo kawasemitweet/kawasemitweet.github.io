@@ -1,0 +1,15 @@
+<!-- wp:paragraph -->
+<p>画像の通り、明日、開催公園内にパンフレットの掲示を予定しておりました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>しかし、本日(4/23)、東京都において、4/25～5/11まで緊急事態宣言が発動され、不要不急の外出自粛要請を受け、残念ですが野外口笛演奏会を延期させていただくこととなりました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>なお、代替日として、現在、5月29日(土)で調整中です。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000000048,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20210423_01.jpg" alt="" class="wp-image-1000000048"/></figure>
+<!-- /wp:image -->

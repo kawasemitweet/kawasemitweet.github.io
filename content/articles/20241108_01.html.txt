@@ -1,0 +1,19 @@
+<!-- wp:paragraph -->
+<p>　今日は、「小川幼稚園」様にて口笛演奏をさせていただきました。<br></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　晴れたポカポカ陽気で、とても過ごしやすい天気の中、園児達も元気一杯に歌ってくれました。<br>　とても楽しいひと時を一緒に過ごさせていただくことができました。ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000060329,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20241108_01.png" alt="" class="wp-image-1000060329"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>「小川幼稚園」園長先生はじめ関係者の皆々様方、本日はありがとうございました。</p>
+<!-- /wp:paragraph -->

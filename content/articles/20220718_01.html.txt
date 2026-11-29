@@ -1,0 +1,23 @@
+<!-- wp:paragraph -->
+<p>今年３回目となります、デイサービスでのボランティア活動が決定致しました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>今回は、「エクセレント町田」様で口笛演奏によるボランティア活動をさせていただけることとなりました。「エクセレント町田」の皆様に楽しいひと時をお届けできたら幸いです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>＜概要＞</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>活動場所：エクセレント町田（町田市常盤町2955-1）<br>活動日時：2022.07.23(土)14:00～15:00<br>活動内容：「昭和歌謡」と「演歌」と「童謡」をメインに口部演奏をさせていただきます。<br>活動主旨：口笛演奏で皆様に楽しいひと時をお届けする(したい)こと。<br></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000020138,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20220718_01.jpg" alt="" class="wp-image-1000020138"/></figure>
+<!-- /wp:image -->

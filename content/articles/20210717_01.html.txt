@@ -1,0 +1,47 @@
+<!-- wp:paragraph -->
+<p>長い間、コロナの影響で延期となっておりました野外口笛演奏会を、9月4日(土)下記の通り、町田シバヒロにて開催致します。<br></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000000051,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20210717_01.jpg" alt="" class="wp-image-1000000051"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>＜開催の主旨＞</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　コロナ禍において、社会全体が暗く沈み不安な日々を過ごす毎日に、こどもの日に３密を避けた野外での口笛演奏を通じて、少しでも多くの地域住民・子供達に笑顔と元気を届けたい。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>＜開催概要＞</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>・開催場所：町田シバヒロ（〒194-0021　東京都町田市中町1-20-23 ）</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>・開催日時：２０２１年９月４日（土）</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　　　1部：10:00開場 / 10:30開演（12:00終演予定）</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　　　2部：12:30開場 / 13:00開演（14:30終演予定）</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　　　※1部、2部入れ替え制</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>・演奏鑑賞：無料</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>※詳細情報：https://kawasemitweet01.peatix.com/</p>
+<!-- /wp:paragraph -->

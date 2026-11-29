@@ -1,0 +1,11 @@
+<!-- wp:paragraph -->
+<p>　4/23(土)「キンダーパーティーpresents 町田春まつり」のステージに出演させていただきます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　出演は、4/23(土)12:00〜13:00を予定しております。お時間の許される方は是非、足を運んで頂けたら幸いです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000010105,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20220415_01.png" alt="" class="wp-image-1000010105"/></figure>
+<!-- /wp:image -->

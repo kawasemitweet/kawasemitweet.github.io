@@ -1,0 +1,15 @@
+<!-- wp:paragraph -->
+<p>　２月は、１年を通して一番寒い時期にも関わらず、ポカポカ陽気の中、今回で３度目となります、「デイサービス心和」様にて口笛演奏をさせていただきました。<br>　馴染みの方々の元気なお姿等も拝見でき、こちらも元気を分けていただきました。とても楽しいひと時を一緒に過ごさせていただくことができました。ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000030180,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20230206_01.png" alt="" class="wp-image-1000030180"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>「デイサービス心和」関係者の皆々様方、本当にありがとうございました。<br></p>
+<!-- /wp:paragraph -->

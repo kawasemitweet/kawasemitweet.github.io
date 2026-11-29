@@ -1,0 +1,15 @@
+<!-- wp:paragraph -->
+<p>11月19日(土)11時～15時において、相模原公園「イベント広場」にて、口笛練習会を実施致します。<br></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000030161,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20221106_01.jpg" alt="" class="wp-image-1000030161"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>＜開催の主旨＞</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>コロナ禍において、屋内施設での練習の成果発表の場や社会福祉への貢献の場（デイサービス施設等でのボランティア活動）が制限されているため、3密を避け神奈川県管理下の屋外施設(相模原公園)をお借りして、県内外の方達と、口笛演奏を通じて交流を図り、街の活性化に寄与する。</p>
+<!-- /wp:paragraph -->

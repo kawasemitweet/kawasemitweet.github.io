@@ -1,0 +1,11 @@
+<!-- wp:paragraph -->
+<p>創設5周年を記念して、口笛コンサートを開催させて頂きます。<br>開催させて頂くにあたり、広く出演者を募らさせて頂きます。<br>ご希望の個人･団体の皆様、ふるってご応募、お待ちしております。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000060355,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20250211_02.jpg" alt="" class="wp-image-1000060355"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000060356,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20250211_03.jpg" alt="" class="wp-image-1000060356"/></figure>
+<!-- /wp:image -->

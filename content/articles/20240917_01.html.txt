@@ -1,0 +1,19 @@
+<!-- wp:paragraph -->
+<p>　初日(9/15)は30℃を超える真夏日でとても暑く、また2日目(9/16)は雨という、野外演奏では決して好条件では無かった2日間でしたが、両日共に沢山の方々が足を止めて、温かい声援を送っていただきました。ありがとうございました。<br>　また、ゲストのことリップ様、口笛太郎様にも、このような天候にも拘わらず、一緒に盛り上げて頂きました。ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000060315,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20240917_01.png" alt="" class="wp-image-1000060315"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000060316,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20240917_02.png" alt="" class="wp-image-1000060316"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000060317,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20240917_03.png" alt="" class="wp-image-1000060317"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>　宮ケ瀬水の郷観光協同組合様、清川観光協会様、ヨネザワ楽器様、旅館みはるの皆様、またご観賞いただきました皆々様方、本当にありがとうございました。<br></p>
+<!-- /wp:paragraph -->

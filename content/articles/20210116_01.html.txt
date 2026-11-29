@@ -1,0 +1,23 @@
+<!-- wp:paragraph -->
+<p>　コロナ禍で、屋内におけるボランティア活動等が出来ない状況下、野外での地域住民の方々との交流が増えております。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　しかしながら、当サークルにおいては野外設備(音響設備や安全設備等)が整っておりませんので、この度、クラウドファンディングにてご支援のお願いをさせていただくことになりました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　どうか、この取り組みに皆様からのご支援を戴けないでしょうか。応援宜しくお願い致します！ </p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}}} -->
+<p class="has-text-align-center">＜ クラウドファンディング先:<a href="https://camp-fire.jp/projects/view/369960">https://camp-fire.jp/projects/view/369960</a> ＞</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}}} -->
+<p class="has-text-align-center">　※ SMAPの草彅剛さんのＣＭでお馴染みの「㈱CAMPFIRE」にて募集中。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000000033,"sizeSlug":"large","linkDestination":"custom"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><a href="https://camp-fire.jp/projects/view/369960" target="_blank" rel="noopener"><img src="../assets/images/articles/20210116_01.png" alt="" class="wp-image-1000000033"/></a></figure>
+<!-- /wp:image -->

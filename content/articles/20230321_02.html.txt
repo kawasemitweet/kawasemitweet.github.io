@@ -1,0 +1,31 @@
+<!-- wp:paragraph -->
+<p>町田シバヒロにて、口笛コンサートを開催いたします。<br></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000030190,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20230321_02.png" alt="" class="wp-image-1000030190"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>＜開催の主旨＞<br>　コロナもほぼ収束し、3月13日以降、「マスク着用は個人の判断が基本」となりました。しかし、長いコロナ禍により、まだまだ社会全体が元のような活気溢れた状態に戻っていない状況下において、町田市管理下の屋外施設(町田シバヒロ)を借用し、市内外の方達と、口笛演奏を通じて交流を図り、街の活性化に寄与する。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>【チケット】<br>　<a href="https://kawasemitweet2023.peatix.com/" target="_blank">https://kawasemitweet2023.peatix.com/</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>【クラウドファンディング】<br>　<a href="https://camp-fire.jp/projects/view/660261" target="_blank">https://camp-fire.jp/projects/view/660261</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>【サークルメンバー募集】<br>　<a href="https://activo.jp/articles/86567" target="_blank">https://activo.jp/articles/86567</a><br>　<a href="https://jmty.jp/tokyo/com-npo/article-z9cwn" target="_blank">https://jmty.jp/tokyo/com-npo/article-z9cwn</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->

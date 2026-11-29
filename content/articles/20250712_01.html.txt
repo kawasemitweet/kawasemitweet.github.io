@@ -1,0 +1,11 @@
+<!-- wp:paragraph -->
+<p>　５周年を記念して、町田市近隣市町村の方々にもっと親近感を持っていただき、皆様に寄り添った活動をしていけるよう、サークルのキャラクター（マスコット）を作成いたしました。<br>　その名も「カワセミン」。どうぞ宜しくお願いします。<br></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000070396,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20250712_01.png" alt="" class="wp-image-1000070396"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>　今まで、当サークルで使用させて頂いておりましたカワセミのイラストにつきましては、著作権者様(コハク様)の許可をいただき、規約を遵守して利用させて頂いておりました。<br>　コハク様、これまで利用させていただき、本当にありがとうございました。<br>　順次、当センター作成のイラストへ切り替えを行って参ります。</p>
+<!-- /wp:paragraph -->

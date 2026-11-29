@@ -1,0 +1,19 @@
+<!-- wp:paragraph -->
+<p>　本日は、忠生中央町内会様主催の「秋まつり」に招待いただき、ひかり療育園内ホールにて、口部演奏をさせていただきました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　朝から秋晴れでとても天気が良く、70名を超える沢山の忠生中央町内会の皆様や、近隣住民の方々と口笛演奏を通じて交流を図らせていただき、とても楽しいひと時を過ごすことができました。本当にありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000030159,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20221103_01.jpg" alt="" class="wp-image-1000030159"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>　忠生中央町内会の皆様並びにその関係者の皆々様方、本当にありがとうございました。<br></p>
+<!-- /wp:paragraph -->

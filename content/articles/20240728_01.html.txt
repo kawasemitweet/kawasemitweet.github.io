@@ -1,0 +1,15 @@
+<!-- wp:paragraph -->
+<p>昨日は、町田市子ども生活部児童青少年課子どもセンター「ぱお分館ＷＡＡＡＯ」様にて口笛演奏をさせていただきました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　とても蒸し暑く、一時的に豪雨があったりと、天気の移り変わりが激しい1日でしたが、沢山のお子様や親御様に来館いただき、楽しいひと時をご一緒させていただきました。ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000050306,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20240728_01.png" alt="" class="wp-image-1000050306"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>「ぱお分館ＷＡＡＡＯ」関係者の皆々様方、本当にありがとうございました。</p>
+<!-- /wp:paragraph -->

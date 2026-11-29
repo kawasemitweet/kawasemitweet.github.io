@@ -1,0 +1,15 @@
+<!-- wp:paragraph -->
+<p>　初日(9/2)は30℃を超える真夏日でとても暑い中、観光でお越しの方々に足を止めて温かい声援をいただきました。ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　また、2日目(9/3)の本日は、昼から雨模様ということもあり、曇り空でしたが、過ごしやすい環境下でコンサートができ、多くの方々にもゆっくりと聴いていただくことが出来ました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000040241,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20230903_01.png" alt="" class="wp-image-1000040241"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>　清川観光協会様、コーエン様、ヨネザワ楽器様、旅館みはる様、宮ケ瀬水の郷商店街関係者の皆様、またご観賞いただきました皆々様方、本当にありがとうございました。<br></p>
+<!-- /wp:paragraph -->

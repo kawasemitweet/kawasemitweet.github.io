@@ -1,0 +1,43 @@
+<!-- wp:paragraph -->
+<p>お陰様で大盛況となりました口笛ミニコンサート（練習会）模様となります。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>当日(9/22)は、お昼から曇り空となり、一雨降りそうな気配もございましたが、最後まで天気も持ち、最後にはアンコールまでいただき、ご来場いただいた多くの方々に楽しく聴いていただくことができました。また、口笛太郎さんには特別講演で4曲を披露していただき、ご来場の方々を魅了していただきました。<br></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:image {"id":1000000015,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large"><img src="../assets/images/articles/20200923_01.jpg" alt="" class="wp-image-1000000015"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>設営風景</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000000016,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large"><img src="../assets/images/articles/20200923_02.jpg" alt="" class="wp-image-1000000016"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>特別ゲストの口笛太郎さんによる演奏風景</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000000017,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large"><img src="../assets/images/articles/20200923_03.jpg" alt="" class="wp-image-1000000017"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>奏者全員による合奏風景</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>コロナ禍の中、町田シバヒロ関係各位の皆々様方、またご来場いただきました皆々様方、そして友情出演いただきました口笛太郎さん、ありがとうございました。</p>
+<!-- /wp:paragraph -->

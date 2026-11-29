@@ -1,0 +1,11 @@
+<!-- wp:paragraph -->
+<p>　本日は、３月上旬並みの穏やかな天気の中、「井の花デイ」様にて口笛演奏をさせていただきました。<br>　「井の花デイ」の皆さまと一緒に、楽しいひと時を過ごさせていただくことができました。ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000060351,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20250125_01.png" alt="" class="wp-image-1000060351"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>「井の花デイ」関係各位の皆々様方、本日は本当にありがとうございました。</p>
+<!-- /wp:paragraph -->

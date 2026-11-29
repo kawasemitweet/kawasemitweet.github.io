@@ -1,0 +1,15 @@
+<!-- wp:paragraph -->
+<p>　今日も、35度を超える猛暑日の中、依存症専門医療機関「よしの病院」様にて口笛演奏をさせていただきました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　今日の猛暑を吹き飛ばすくらい、大きな声で元気よく一緒に歌ってくださいました。<br>　「よしの病院」の皆さまと一緒に、楽しいひと時を過ごさせていただくことができました。ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000070412,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20250829_01.png" alt="" class="wp-image-1000070412"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>「よしの病院」関係各位の皆々様方、本日は本当にありがとうございました。</p>
+<!-- /wp:paragraph -->

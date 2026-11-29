@@ -1,0 +1,19 @@
+<!-- wp:paragraph -->
+<p>　初日(7/16)は悪天候(豪雨と雷雨)でほとんど来場者のいない中、清川観光協会の方々、宮ケ瀬水の郷商店街関係者の方々等から温かい声援をいただき、ありがとうございました。<br>　また、2日目(7/17)の本日は、どうにか雨に降られずに多くの方々に聴いていただくことが出来ました。<br></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000020134,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20220717_01.jpg" alt="" class="wp-image-1000020134"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000020135,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20220717_02.jpg" alt="" class="wp-image-1000020135"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000020136,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20220717_03.jpg" alt="" class="wp-image-1000020136"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>清川観光協会様、ヨネザワ楽器様、旅館みはる様、宮ケ瀬水の郷商店街関係者の皆様、またご観賞いただきました皆々様方、本当にありがとうございました。<br></p>
+<!-- /wp:paragraph -->

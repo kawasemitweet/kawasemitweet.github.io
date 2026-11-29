@@ -1,0 +1,31 @@
+<!-- wp:paragraph -->
+<p>　８月１１日開催のカワセミツイート主催『防災教室』が、町田市防災活動ポータルサイト「まちだ防災カレッジ」ＨＰにも掲載していただきました。まだ空きがございますので、是非、この機会に防災意識醸成を図って頂けましたら幸いです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:image {"id":1000070400,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20250718_01.png" alt="" class="wp-image-1000070400"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>＜楽しく学べる防災教室　申込先＞<br><a href="https://kawasemitweet-bousai-school.peatix.com" target="_blank" style="letter-spacing: 0.2px;">https://kawasemitweet-bousai-school.peatix.com</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>＜まちだ防災カレッジ　リンク先＞<br><a href="https://www.machida-bousai-college.com/manabu/" target="_blank" style="letter-spacing: 0.2px;">https://www.machida-bousai-college.com/manabu/</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->

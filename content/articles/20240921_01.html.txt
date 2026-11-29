@@ -1,0 +1,11 @@
+<!-- wp:paragraph -->
+<p>今回の宮ケ瀬演奏会模様が、地元CATVのJ:COM(11ch)で放送して頂いております。<br>是非、お時間が許されましたら、ご視聴くださいませ。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>番組名：ジモトトピックス（デジタル11ch）※相模原・大和<br>放送日時：9/21、9/22　11:00～/17:00～/20:30～</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>リンク先：<a href="https://c.myjcom.jp/jch/east_02/regular/jimotopi_kanagawakenou.html" target="_blank">https://c.myjcom.jp/jch/east_02/regular/jimotopi_kanagawakenou.html</a></p>
+<!-- /wp:paragraph -->

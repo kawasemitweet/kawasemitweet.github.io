@@ -1,0 +1,27 @@
+<!-- wp:paragraph -->
+<p>当日(11/1)は森のステージにて行楽のお客様方も口笛を口ずさまれて参加されたり、観客も一緒に皆で楽しく口笛練習会を行いました。<br></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000000021,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20201102_01.jpg" alt="" class="wp-image-1000000021"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>設営風景</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000000022,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20201102_02.jpg" alt="" class="wp-image-1000000022"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>合奏風景</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>コロナ禍の中、文吾林造園（株）東京本社の皆々様方、西片倉町会の皆々様方、行楽でお越しの近隣住民や八王子市及び他府県からお越しの皆々様方、本当にありがとうございました。</p>
+<!-- /wp:paragraph -->

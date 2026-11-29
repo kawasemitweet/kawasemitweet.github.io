@@ -1,0 +1,23 @@
+<!-- wp:paragraph -->
+<p>　昨日(11/19)は秋晴れで風もなく穏やかな天候に恵まれ、相模原公園内イベント広場にて口笛練習会を行いました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　行楽日和ということもあり、家族連れの方や犬の散歩をされておられる方等、沢山の方々が足を止めて聴いていただき、演奏を楽しんで下さいました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><br></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000030163,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20221120_01.png" alt="" class="wp-image-1000030163"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000030164,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20221120_02.png" alt="" class="wp-image-1000030164"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>　コロナ禍の中、神奈川県公園協会及び相模原公園管理事務所関係各位の皆々様方、近隣住民や相模原市及び他府県からお越しの皆々様方、本当にありがとうございました。<br></p>
+<!-- /wp:paragraph -->

@@ -1,0 +1,7 @@
+<!-- wp:paragraph -->
+<p>　本日は、防災教室第１回目を開催いたしました。<br>　沢山の方々に受講いただき、楽しみながら防災スキルを習得していただくことができ、ありがとうございました。<br>　皆さん、とても真剣に座学講義を聞いていただき、実技講義に至っては、30分超過致しましたが、ひとりの脱落者も無く、全員習得されました。受講者の皆様、本当にお疲れ様でした。<br>　次回、第２回目は6/24です。新たな受講者の皆様、お会いできるのを楽しみにしております。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000070388,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20250614_01.png" alt="" class="wp-image-1000070388"/></figure>
+<!-- /wp:image -->

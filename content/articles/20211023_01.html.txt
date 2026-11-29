@@ -1,0 +1,23 @@
+<!-- wp:paragraph -->
+<p>宮ヶ瀬音の輪実行委員会と清川村を愛する有志の会主催(ヨネザワ楽器イベント事業部制作協力)の「清川村・宮ヶ瀬 屋外音楽イベント 秋ステージ」に11月20日(土)11:00～14:00、参加させていただくこととなりました。<br></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>・開催場所：宮ヶ瀬 水の郷プロムナード展望台ステージ(宮ヶ瀬湖畔園地内)</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>・開催日時：２０２１年１１月２０日（土）１１：００～１４：００（雨天決行）</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>・開催主旨：音楽(口笛演奏)で町田市近隣地域(宮ヶ瀬水の郷)の活性化にお役に立ちたい。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000010069,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20211023_01.png" alt="" class="wp-image-1000010069"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}}} -->
+<p class="has-text-align-center"><strong>【宮ヶ瀬 水の郷プロムナード展望台ステージ　見取り図】</strong><br></p>
+<!-- /wp:paragraph -->

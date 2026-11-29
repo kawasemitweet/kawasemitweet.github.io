@@ -1,0 +1,39 @@
+<!-- wp:paragraph -->
+<p>　口笛の聖地として、山梨県笛吹市石和町の石和温泉駅前公園に口笛モニュメントが建立(口笛建立委員会代表：日本口笛奏者連盟会長　高橋一眞)される事になりました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　当カワセミツイートもこれに賛同・協力しております。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　また、その完成記念式典が行われますので、お時間のある方は是非、足を運んで頂けたら幸いです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　　（詳細）</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　　　・2021.10.30　13時頃～　　前日祭（口笛ライブ　等）</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　　　・2021.10.31　11時～12時　完成記念式典</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　　　・2021.10.31　13時～15時　口笛コンサート</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　　　※当日は、カワセミツイートのメンバーも参加致します。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000010063,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20211009_01.png" alt="" class="wp-image-1000010063"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading"><strong>　<span style="text-decoration:underline">会場見取り図</span></strong></h3>
+<!-- /wp:heading -->

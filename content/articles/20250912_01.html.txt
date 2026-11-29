@@ -1,0 +1,11 @@
+<!-- wp:paragraph -->
+<p>　なんとなんと、今年、８回目のボランティア活動が決定致しました。<br>　昨年１月に活動させていただき、今回２回目となります、老人ホーム「サニーライフ町田」様で口笛演奏によるボランティア活動をさせていただけることとなりました。「サニーライフ町田」の皆様に楽しいひと時をお届けできたら幸いです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>＜概要＞<br>活動場所：有料老人ホーム_サニーライフ町田<br>　　　　（東京都町田市成瀬が丘2-2-3）　<br>活動日時：2025.9.17(水)　14:00～15:00<br>活動内容：「昭和歌謡」と「演歌」と「童謡」をメインに口部演奏をさせていただきます。<br>活動主旨：口笛演奏で皆様に楽しいひと時をお届けする(したい)こと。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000070419,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20250912_01.png" alt="" class="wp-image-1000070419"/></figure>
+<!-- /wp:image -->

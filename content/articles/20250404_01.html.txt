@@ -1,0 +1,23 @@
+<!-- wp:paragraph -->
+<p>　おそらく世界初であろう、口笛サークル主催の『防災教室』を開催いたします。<br>　地震等の災害時に役立つ、口笛サークルならではの防災スキルを身につけていただきます。<br>　受講をご希望の方は、下記よりお申込みください。参加費は無料です。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>＜申込先＞<br><a href="https://kawasemitweet-bousai.peatix.com" target="_blank">https://kawasemitweet-bousai.peatix.com</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000070372,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20250404_01.png" alt="" class="wp-image-1000070372"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000070373,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20250404_02.png" alt="" class="wp-image-1000070373"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>※町田市民フォーラム　３Ｆ、４Ｆ　各所にパンフレットも設置中！！<br>　ご自由にお取りください。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000070374,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20250404_03.png" alt="" class="wp-image-1000070374"/></figure>
+<!-- /wp:image -->

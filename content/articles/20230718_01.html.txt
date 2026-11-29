@@ -1,0 +1,15 @@
+<!-- wp:paragraph -->
+<p>　今年５回目となります、ボランティア活動が決定致しました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　今回は、町田市認可保育所「ひかりの子保育園」様で口笛演奏によるボランティア活動をさせていただけることとなりました。「ひかりの子保育園」の皆様に楽しいひと時をお届けできたら幸いです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>＜概要＞</strong><br>活動場所：ひかりの子保育園（東京都町田市木曽西1-34-1）<br>活動日時：2023.8.10(木)10:00～10:30<br>活動内容：「童謡」と「アニメソング」をメインに口部演奏をさせていただきます。<br>活動主旨：口笛演奏で皆様に楽しいひと時をお届けする(したい)こと。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000040229,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20230718_01.png" alt="" class="wp-image-1000040229"/></figure>
+<!-- /wp:image -->

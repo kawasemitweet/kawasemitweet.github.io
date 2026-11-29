@@ -7,8 +7,18 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const site = path.join(root, '_site');
 const siteConfig = JSON.parse(fs.readFileSync(path.join(root, 'data/site.json'), 'utf8'));
 const publicBase = new URL(siteConfig.publicUrl || 'https://kawasemitweet.github.io/').href;
-const posts = JSON.parse(fs.readFileSync(path.join(root, 'data/posts.json'), 'utf8'));
-const pages = JSON.parse(fs.readFileSync(path.join(root, 'data/pages.json'), 'utf8'));
+const contentRoot = path.join(root, 'content');
+function loadContentRecords(records) {
+  return records.map(({ contentFile, ...record }) => {
+    if (typeof contentFile !== 'string' || !contentFile) throw new Error(`Missing contentFile for ${record.title || record.filename || 'content record'}`);
+    const filePath = path.resolve(contentRoot, contentFile);
+    const relativePath = path.relative(contentRoot, filePath);
+    if (relativePath.startsWith('..') || path.isAbsolute(relativePath)) throw new Error(`Invalid contentFile path: ${contentFile}`);
+    return { ...record, contentHtml: fs.readFileSync(filePath, 'utf8') };
+  });
+}
+const posts = loadContentRecords(JSON.parse(fs.readFileSync(path.join(root, 'data/posts.json'), 'utf8')));
+const pages = loadContentRecords(JSON.parse(fs.readFileSync(path.join(root, 'data/pages.json'), 'utf8')));
 
 fs.rmSync(site, { recursive: true, force: true });
 for (const folder of ['archive', 'pages']) fs.mkdirSync(path.join(site, folder), { recursive: true });

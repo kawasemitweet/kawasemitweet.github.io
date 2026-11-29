@@ -1,0 +1,19 @@
+<!-- wp:paragraph -->
+<p>　今日は、町田市認可保育所「ひかりの子保育園」様にて口笛演奏をさせていただきました。<br>　本日も、町田市は30度を超える真夏日となりましたが、それにも負けない園児達のパワーを頂戴しました。<br>　一緒に元気一杯に園児たちにも歌っていただき、とても楽しいひと時を過ごさせていただくことができました。ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000040231,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20230810_01.png" alt="" class="wp-image-1000040231"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000040232,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20230810_02.png" alt="" class="wp-image-1000040232"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000040233,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20230810_03.png" alt="" class="wp-image-1000040233"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>「ひかりの子保育園」理事長、園長先生はじめ関係者の皆々様方、本日はありがとうございました。<br></p>
+<!-- /wp:paragraph -->

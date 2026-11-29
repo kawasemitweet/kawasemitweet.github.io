@@ -1,0 +1,15 @@
+<!-- wp:paragraph -->
+<p>　昨日、晴天の中、子供の日に町田シバヒロにて、口笛コンサートを開催いたしました。<br>　沢山の近隣住民のファミリーや、いつもお世話になっている近隣のデイサービスの方々など、沢山の方々に少しでも笑顔を届けることができたとしたのであれば、幸いでございます。<br>　これからも本活動を続け、少しでも多くの方に笑顔と元気を届けていきたいと思っております。<br>　ゲスト出演いただきました「ことリップ様」、そして関係各位の皆様、本当にありがとうございました。<br></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000030206,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20230506_02.jpg" alt="" class="wp-image-1000030206"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000030207,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20230506_03.jpg" alt="" class="wp-image-1000030207"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000030208,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20230506_04.jpg" alt="" class="wp-image-1000030208"/></figure>
+<!-- /wp:image -->

@@ -1,0 +1,35 @@
+<!-- wp:paragraph -->
+<p>町田夏祭り　口笛演奏にて出演して参りました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>当日(8/16)は、お昼から雨が降る予報にも関わらず晴天にて、無事10曲を口笛演奏させていただき、ご来場いただいた多くの方々に聴いていただき、楽しんでいただくことができました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000000007,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large"><img src="../assets/images/articles/20200817_01.jpg" alt="" class="wp-image-1000000007"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p><span style="text-decoration:underline">口笛演奏曲は、下記の10曲で夏や町田市に関係深い曲を主に選曲しております。</span></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>１、さんぽ<br>２、ドレミの歌<br>３、夕焼け小焼け<br>４、七つの子<br>５、夏の思い出<br>６、青い山脈<br>７、カプリ島<br>８、美しい十代<br>９、あの丘超えて<br>10、今日の日はさようなら</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>キンダーパーティー及び関係各位の皆々様方、大変お世話になりました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>ありがとうございました。</p>
+<!-- /wp:paragraph -->

@@ -1,0 +1,15 @@
+<!-- wp:paragraph -->
+<p>ＧＷ５周年記念コンサート情報が、町田市公式ＨＰや町田シバヒロ公式ＨＰ上で紹介していただいております。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><span style="text-decoration:underline">・町田市公式ＨＰ掲載先</span><a href="https://www.city.machida.tokyo.jp/event/event-info/index_all.html" target="_blank"><br>https://www.city.machida.tokyo.jp/event/event-info/index_all.html</a><br><span style="text-decoration:underline">・町田シバヒロ公式ＨＰ掲載先</span><a href="https://machida-shibahiro.jp/" target="_blank"><br>https://machida-shibahiro.jp/</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><br></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000070370,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20250401_01.png" alt="" class="wp-image-1000070370"/></figure>
+<!-- /wp:image -->

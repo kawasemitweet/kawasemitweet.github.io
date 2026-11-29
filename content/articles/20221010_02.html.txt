@@ -1,0 +1,31 @@
+<!-- wp:paragraph -->
+<p>　川崎市国際交流センターにて10/7～10/9にかけて開催されました、口笛世界大会(WWC)本選に出場して参りました。結果は残念ながら入賞には至りませんでした。応援いただきました皆様のご期待に応えることはできませんでしたが、貴重な良い経験になりました。皆様に楽しんでいただける演奏を提供していけるよう、今後益々精進して参ります。本当にありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　また、昨年「子供の日」に当サークル主催のコンサートにゲスト出演していただきました、海老原様が「音源伴奏カテゴリ 成人部門」で3位受賞されました。おめでとうございました。また、是非、当サークルイベントにお越し頂けたら幸いです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>＜アライドアーツカテゴリ部門　本選結果＞</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>優勝　：儀間 太久実　　　（個人）<br>準優勝：武田 裕煕　　　&nbsp; &nbsp;（個人）<br>３位　：ＥＸ－Ｆ　　　　（個人）<br>入賞外：カワセミツイート（団体）<br>入賞外：ことリップ　　　（団体）<br>入賞外：たまぶえ　　　　（団体）<br>入賞外：くちぶえお気楽隊（団体）<br>入賞外：くにたっちミニ　（団体）</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000020151,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20221010_02.jpg" alt="" class="wp-image-1000020151"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000020152,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20221010_03.jpg" alt="" class="wp-image-1000020152"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000020153,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20221010_04.jpg" alt="" class="wp-image-1000020153"/></figure>
+<!-- /wp:image -->

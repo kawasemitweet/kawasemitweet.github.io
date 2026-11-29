@@ -1,0 +1,19 @@
+<!-- wp:paragraph -->
+<p>ボランティア活動が決定致しました。<br>　今回は、2023年にも活動させていただきました、町田市認可保育所「町田プチ･クレイシュ」様でまた口笛演奏によるボランティア活動をさせていただけることとなりました。「町田プチ･クレイシュ」の皆様に楽しいひと時をお届けできたら幸いです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>＜概要＞<br></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>活動場所：町田プチ･クレイシュ（東京都町田市原町田6-28-19 フジビル98 1F）<br>活動日時：2026.8.21(金)15:00～16:00<br>活動内容：「童謡」と「アニメソング」をメインに口部演奏をさせていただきます。<br>活動主旨：口笛演奏で皆様に楽しいひと時をお届けする(したい)こと。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000080457,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20260809_01.png" alt="" class="wp-image-1000080457"/></figure>
+<!-- /wp:image -->
