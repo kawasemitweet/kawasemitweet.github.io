@@ -1,0 +1,47 @@
+name: Check editor content changes
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  editor-content-guard:
+    name: editor-content-guard
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out pull request and base history
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: Check pull request author's repository permission
+        id: permission
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const username = context.payload.pull_request.user.login;
+            let permission = 'none';
+            try {
+              const result = await github.rest.repos.getCollaboratorPermissionLevel({
+                owner,
+                repo,
+                username,
+              });
+              permission = result.data.permission;
+            } catch (error) {
+              // Non-collaborators may receive 404; they must still pass the content check.
+              if (error.status !== 404) throw error;
+            }
+            const isAdmin = permission === 'admin';
+            core.setOutput('is_admin', String(isAdmin));
+            core.info(`${username} has ${permission} permission`);
+
+      - name: Check protected content structure
+        if: steps.permission.outputs.is_admin != 'true'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: node tools/check-editor-content.mjs
