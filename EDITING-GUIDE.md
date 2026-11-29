@@ -1,0 +1,70 @@
+# ブラウザで文章を直す方法
+
+パソコンに専用ソフトを入れず、GitHubの画面から文章を変更する手順です。
+
+## 公開される情報に注意
+
+このサイトはGitHubの無料プランで公開するため、サイトの表示内容だけでなく、元になるファイルも誰でも見られる状態になります。文章や画像のほか、HTMLなどのファイルも公開されます。[GitHub Pagesは無料プランでは公開リポジトリで利用する必要があります](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site)。
+
+パスワード、住所、個人の連絡先、公開前の情報など、知られてはいけない内容は書かないでください。一度保存した内容は、あとから消しても変更履歴に残ることがあります。
+
+## 1. 直したい内容に合わせてファイルを開く
+
+下のリンクを押すと、GitHub上の該当ファイルが開きます。
+
+- [活動記録の記事](https://github.com/kawasemitweet/kawasemitweet.github.io/blob/main/data/posts.json)
+- [固定ページ（グッズショップ・リンク・詳細など）](https://github.com/kawasemitweet/kawasemitweet.github.io/blob/main/data/pages.json)
+- [トップページの紹介文](https://github.com/kawasemitweet/kawasemitweet.github.io/blob/main/templates/home.html)
+
+固定ページのファイルが開いたら、ページ名を目印に探します。記事の場合は、記事タイトルか日付を目印にします。ブラウザのページ内検索は`Ctrl+F`で開けます。
+
+## 2. 文章を書き換える
+
+1. 開いた画面の右上にある鉛筆のマーク（「Edit this file」）を押します。
+2. 編集画面で`Ctrl+F`を押し、直したい文章を探します。
+3. 文章の部分だけを書き換えます。例えば、`<p>変更前の案内</p>`の「変更前の案内」だけを直し、前後の`<p>`と`</p>`は残します。
+4. 編集が終わったら画面を下へ移動し、「Commit changes...」（変更を保存）を押します。画面が日本語表示の場合は、同じ意味のボタンを押してください。
+
+## 3. 変更を確認して公開する
+
+1. 変更の説明を入力します。例: `活動記録の文章を修正`
+2. 「Create a new branch for this commit and start a pull request」（新しい作業場所を作って、変更を確認してもらう）を選び、「Propose changes」（変更を提案）を押します。日本語表示の場合も同じ意味の選択肢を選んでください。
+3. 次の画面で変更内容を確認し、「Create pull request」を押します。
+4. 変更を公開してよければ「Merge pull request」（変更を取り込む）、続けて「Confirm merge」（確認）を押します。
+5. GitHubが自動でサイトを更新します。数分待ってから[公開サイト](https://kawasemitweet.github.io/)を開き直してください。
+
+「Create pull request」で開く画面は、変更を公開する前に内容を確認する場所です。編集した文章が合っているか確認してから、手順4へ進みます。
+
+## 間違えないために
+
+- 文章以外の記号やタグ、特に`"`、`<p>`、`</p>`、改行記号は消したり書き換えたりしないでください。表示が崩れる原因になります。
+- 画像やリンクの追加・変更、メニューや見た目の変更は、文章の書き換えより複雑です。変更したい内容をまとめて相談してください。
+- 公開に失敗した場合は、同じ場所を続けて編集せず、画面に出たエラーを控えて相談してください。
+
+GitHub画面の操作については[GitHub公式の編集ガイド](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files)も参照できます。
+
+## 間違えて変更したときに元へ戻す
+
+### まだ公開していない場合
+
+変更の確認画面（プルリクエスト）を開き、画面下の「Close pull request」を押します。確認画面を閉じるだけなので、公開サイトには反映されません。
+
+### すでに公開した場合
+
+1. [サイトのGitHubページ](https://github.com/kawasemitweet/kawasemitweet.github.io)を開き、上部の「Pull requests」を押します。
+2. 「Closed」を選び、戻したい変更のタイトルを押します。
+3. 画面下の「Revert」を押します。戻すための変更確認画面が作られます。
+4. その画面で「Create pull request」を押し、内容を確認してから「Merge pull request」「Confirm merge」を押します。
+5. 数分後、公開サイトを開き直します。
+
+「Revert」が見つからない場合や、押した後にエラーが出た場合は、そこで止めてサイト管理者に相談してください。[GitHub公式の取り消し手順](https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/reverting-a-pull-request)も参照できます。
+
+## GitHub Copilotに文章を相談する
+
+Copilotの個人向け無料プランでも、GitHub上のチャットで質問できます。無料利用には月ごとの上限があり、使い切ると次の利用枠が更新されるまで待つ必要があります。[GitHubのCopilotプラン](https://docs.github.com/en/copilot/get-started/plans)を参照してください。
+
+この手順書だけでは分からないときは、ファイルを開いた画面の右上にあるCopilotアイコンを押します。見つからない場合は[Copilotのページ](https://github.com/copilot)を開き、チャット欄に質問を入力します。例えば、次のように聞けます。
+
+> 編集手順の「変更を確認して公開する」を進めていますが、「Create pull request」が見つかりません。今の画面で次にどこを押せばよいか、ボタン名を使って説明してください。ファイルやサイトは変更せず、操作方法だけ教えてください。
+
+Copilotに相談するのは操作方法が分からないときだけで構いません。Copilotの返事を読んで操作するのは本人です。変更を公開する前に、確認画面で内容を読み直してください。[GitHub Copilot公式の使い方](https://docs.github.com/en/copilot/how-tos/copilot-on-github/chat-with-copilot/chat-in-github)も参照できます。
