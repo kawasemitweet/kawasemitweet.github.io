@@ -1,0 +1,24 @@
+<!-- wp:paragraph -->
+<p>昨日(12/25)は、「桜実会 デイサービス玉川学園くつろぎ」様にて口笛演奏をさせていただきました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>クリスマスでしたので、プログラムにクリスマスソングを沢山盛り込み、その他、童謡、昭和歌謡など、沢山の方々に一緒に口ずさんで戴いたり、手拍子して戴いたり、昔を懐かしまれる方等、大変喜んでいただけました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000010095,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20211226_01.png" alt="" class="wp-image-1000010095"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>演奏風景</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>「桜実会 デイサービス玉川学園くつろぎ」関係者の皆々様方、本当にありがとうございました。<br>
+</p>
+<!-- /wp:paragraph -->

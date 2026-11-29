@@ -1,0 +1,21 @@
+<!-- wp:paragraph -->
+<p>今年３回目となります、ボランティア活動が決定致しました。<br>
+　2年前に活動させていただきました、児童発達支援サービス「ウィズユー町田中町」様で、今年も口笛演奏によるボランティア活動をさせていただきます。<br>
+「ウィズユー町田中町」の皆様に楽しいひと時をお届けできたら幸いです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000080469,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20261004_01.png" alt="" class="wp-image-1000080469"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>＜概要＞<br>
+活動場所：ウィズユー町田中町（町田市中町1-8-2）<br>
+活動日時：2026.10.12(月･祝)10:30～11:30<br>
+活動内容：「童謡」と「アニメソング」をメインに口部演奏をさせていただきます。<br>
+活動主旨：口笛演奏で皆様に楽しいひと時をお届けする(したい)こと。</p>
+<!-- /wp:paragraph -->

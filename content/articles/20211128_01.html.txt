@@ -1,0 +1,28 @@
+<!-- wp:paragraph -->
+<p>本日(11/28)、風もなく、秋晴れの大変良い陽気の中、「デイサービス心和」様にて口笛演奏をさせていただきました。沢山の方々に一緒に口ずさんで戴いたり、手拍子して戴いたり、昔を懐かしまれる方等、大変喜んでいただけました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000010085,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20211128_01.png" alt="" class="wp-image-1000010085"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>演奏風景１</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000010086,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20211128_02.png" alt="" class="wp-image-1000010086"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>演奏風景２</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>本日は、「デイサービス心和」関係者の皆々様方、本当にありがとうございました。<br>
+</p>
+<!-- /wp:paragraph -->

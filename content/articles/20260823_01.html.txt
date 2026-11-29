@@ -1,0 +1,19 @@
+<!-- wp:paragraph -->
+<p>　NPO法人アスレチッククラブ町田　町田ゼルビアスポーツクラブ　「PALアフタースクール」様で口笛演奏によるボランティア活動をさせていただけることとなりました。「PALアフタースクール」の皆様に楽しいひと時をお届けできたら幸いです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000080461,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20260823_01.png" alt="" class="wp-image-1000080461"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>＜概要＞<br>
+活動場所：成瀬会館（町田市成瀬4丁目13-7）<br>
+活動日時：2026.8.31(月)13:30～14:30<br>
+活動内容：「童謡」と「アニメソング」をメインに口部演奏をさせていただきます。<br>
+活動主旨：口笛演奏で皆様に楽しいひと時をお届けする(したい)こと。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>※利用児童以外の観覧不可</p>
+<!-- /wp:paragraph -->

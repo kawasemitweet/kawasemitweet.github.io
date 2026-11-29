@@ -1,0 +1,14 @@
+<!-- wp:paragraph -->
+<p>今年も町田市地域活動SPOの地域活動イベント(まちだ地域まるごとキャンパス)において、学生受け入れに協力させていただくこととなりました。<br>
+今回は、昨年の２倍、4名の学生の方々にボランティア活動やまちの地域活性化に一緒に取り組んで頂きます。学生の皆様、一緒に楽しみましょうね(^.^)<br>
+※当サークル主催イベントにおいて、募金箱を設置し、熊本地震に係る義援金の募集を行って参ります。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>＜町田市地域活動SPOリンク先＞<a href="https://machida-support.or.jp/report/performance/marucam26-0709/" target="_blank"><br>
+https://machida-support.or.jp/report/performance/marucam26-0709/</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000080455,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20260801_01.png" alt="" class="wp-image-1000080455"/></figure>
+<!-- /wp:image -->

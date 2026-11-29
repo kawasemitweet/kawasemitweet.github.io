@@ -1,0 +1,11 @@
+<!-- wp:paragraph -->
+<p>5月5日(子供の日)、口笛コンサートのゲストと致しまして、「早稲田大学口笛サークルことリップ」様がゲスト出演していただけることとなりました。ありがとうございます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>【チケット入手先】<a href="https://kawasemitweet2023.peatix.com/" target="_blank">https://kawasemitweet2023.peatix.com/</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000030194,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20230412_04.png" alt="" class="wp-image-1000030194"/></figure>
+<!-- /wp:image -->

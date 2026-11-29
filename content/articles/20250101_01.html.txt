@@ -1,0 +1,15 @@
+<!-- wp:paragraph -->
+<p>新年あけましておめでとうございます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>おかげさまで当サークル「カワセミツイート」も、今年、創設５周年を迎えることができました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>これからも、町田市近隣市町村の皆さまへ、元気をお届けできるよう、口笛演奏を通じて、社会貢献に努めて参ります。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000060347,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20250101_01.gif" alt="" class="wp-image-1000060347"/></figure>
+<!-- /wp:image -->

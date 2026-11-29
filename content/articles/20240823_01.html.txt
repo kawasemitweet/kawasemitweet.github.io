@@ -1,0 +1,25 @@
+<!-- wp:paragraph -->
+<p>　9月15日(日)、16日(月･祝)と二日間に渡って、カワセミツイート主催「口笛演奏会」を開催いたします。　※雨天決行</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>・開催場所：宮ヶ瀬 水の郷プロムナード展望台ステージ(宮ヶ瀬湖畔園地内)</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>・開催日時：２０２４年９月１５日（日）　　第一回１１：００～１３：００<br>
+　　　　　　　　　　　　　　　　　　　　　第二回１３：３０～１５：３０<br>
+　　　　　　２０２４年９月１６日（月･祝） 第三回１１：００～１３：００</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>・開催主旨：音楽(口笛演奏)で町田市近隣地域(宮ヶ瀬水の郷)の活性化にお役に立ちたい。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>・開催協力：宮ケ瀬水の郷観光協同組合、清川観光協会、ヨネザワ楽器、旅館みはる</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000050313,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20240823_01.png" alt="" class="wp-image-1000050313"/></figure>
+<!-- /wp:image -->

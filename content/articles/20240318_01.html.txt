@@ -1,0 +1,11 @@
+<!-- wp:paragraph -->
+<p>　昨日(3/17)は、とてもお天気は良かったのですが、春一番を思わせるような風の強い1日となりました。しかし、お子様の大好きなアニメソングや流行歌や腹話術などを交えながら口笛演奏をさせていただき、ご来場いただきました多くの方々と一緒に楽しませていただきました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　キンダーパーティー開催事務局の皆様及び関係各位の皆々様方、ご来場いただきご観賞いただきました皆々様方、ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000050271,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20240318_01.png" alt="" class="wp-image-1000050271"/></figure>
+<!-- /wp:image -->

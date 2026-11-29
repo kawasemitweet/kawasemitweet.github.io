@@ -1,0 +1,8 @@
+<!-- wp:paragraph -->
+<p>町田シバヒロにて、野外口笛演奏会を9月4日(土)に無事開催することができました。当日は、小雨が降る中、わざわざ足を止めて聴いていただいた方々、本当にありがとうございました。少しでも、このコロナ禍で近隣住民の方々等に笑顔を届けることができましたら幸いでございます。また、ご支援頂きました方々、本当にありがとうございました。<br>
+</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000010059,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20210905_01.jpg" alt="" class="wp-image-1000010059"/></figure>
+<!-- /wp:image -->
