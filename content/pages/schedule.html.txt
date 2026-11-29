@@ -15,9 +15,9 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>・各クラス月1回程度（週末に不定期で実施中）</p>
+<p>・月2回（第1日曜日・第3土曜日）</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>※クラス　：レベル•志向性により２クラス(上級•音楽性重視、初中級•愉しみ重視)分け。<br>※練習会場：町田市民フォーラム（<a href="https://www.city.machida.tokyo.jp/kurashi/community/shimin/com/com14.html" target="_blank" style="text-align: inherit; letter-spacing: 0.2px;">場所</a>）</p>
+<p>※練習会場：町田市民フォーラム（<a href="https://www.city.machida.tokyo.jp/kurashi/community/shimin/com/com14.html" target="_blank" style="text-align: inherit; letter-spacing: 0.2px;">場所</a>）</p>
 <!-- /wp:paragraph -->
