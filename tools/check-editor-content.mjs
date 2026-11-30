@@ -1,16 +1,15 @@
 import { execFileSync } from 'node:child_process';
-import { readFileSync } from 'node:fs';
-
 const base = process.env.BASE_SHA;
-if (!base) {
-  console.error('BASE_SHA is required.');
+const head = process.env.HEAD_SHA;
+if (!base || !head) {
+  console.error('BASE_SHA and HEAD_SHA are required.');
   process.exit(2);
 }
 
-const files = execFileSync('git', ['diff', '--name-only', '--diff-filter=ACDMRT', `${base}...HEAD`], {
+const files = execFileSync('git', ['diff', '--name-only', '-z', '--no-renames', base, head], {
   encoding: 'utf8',
-}).trim().split(/\r?\n/).filter(Boolean);
-const protectedPath = /^(?:content\/(?:pages|articles)\/.*\.html\.txt|templates\/home\.html)$/;
+}).split('\0').filter(Boolean);
+const editablePath = /^(?:content\/(?:pages|articles)\/.*\.html\.txt|templates\/home\.html)$/;
 const violations = [];
 
 function structure(source) {
@@ -22,12 +21,17 @@ function structure(source) {
   }).join('');
 }
 
-for (const file of files.filter((path) => protectedPath.test(path))) {
+for (const file of files) {
+  if (!editablePath.test(file)) {
+    violations.push(`${file}: 本文編集用の許可対象外です`);
+    continue;
+  }
+
   let original;
   let updated;
   try {
     original = execFileSync('git', ['show', `${base}:${file}`], { encoding: 'utf8' });
-    updated = readFileSync(file, 'utf8');
+    updated = execFileSync('git', ['show', `${head}:${file}`], { encoding: 'utf8' });
   } catch {
     violations.push(`${file}: ファイルの追加・削除は許可されていません`);
     continue;
@@ -38,9 +42,9 @@ for (const file of files.filter((path) => protectedPath.test(path))) {
 }
 
 if (violations.length) {
-  console.error('文章と <br> タグ以外の変更を検出しました。変更を戻してください:');
+  console.error('許可されていないファイル変更、または文章と <br> タグ以外の変更を検出しました:');
   for (const violation of violations) console.error(`- ${violation}`);
   process.exit(1);
 }
 
-console.log('編集可能ファイルは文章と <br> タグ以外変更されていません。');
+console.log('許可対象ファイルだけが変更され、文章と <br> タグ以外の構造は維持されています。');
