@@ -1,0 +1,27 @@
+<!-- wp:paragraph -->
+<p>　昨年に引き続き、今年も12月18日(土)11時30分～13時50分において、多摩センター 三角広場「野外ステージ」にて、クリスマスライブを開催致します。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>是非、お時間が許されましたらお越しいただき、楽しんでいただけたら幸いです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000010083,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20211123_01.png" alt="" class="wp-image-1000010083"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>昨年(R02)のライブ風景</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>＜開催の主旨＞</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p> 　多摩市管理下の屋外施設(多摩センター三角広場)をお借りして、市内外の方達と、口笛演奏を通じて交流を図り、街の活性化に寄与する。</p>
+<!-- /wp:paragraph -->

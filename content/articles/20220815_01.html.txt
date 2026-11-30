@@ -1,0 +1,28 @@
+<!-- wp:paragraph -->
+<p>夏祭り口笛ライブ模様となります。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>昨日(8/14)は、「多摩センター夏まつり2022」最大イベントの「たまよさこい」もあるとあって、沢山の方が足を止めていただき、演奏を楽しんでくださいました。暑い中、本当にありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>演奏中には、ステージに被りついて聴いて頂いたお子様や、演奏後には、癌を患い闘病中の方から、励みになったとの言葉をかけて戴けるなど、近隣住民の方々と楽しいひと時(交流)を図らせていただきました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000020146,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20220815_01.jpg" alt="" class="wp-image-1000020146"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000020147,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20220815_02.jpg" alt="" class="wp-image-1000020147"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>　暑い中、多摩市役所関係各位の皆々様方、またご観賞いただきました皆々様方、そして近隣住民の皆々様方、本当にありがとうございました。<br>
+</p>
+<!-- /wp:paragraph -->

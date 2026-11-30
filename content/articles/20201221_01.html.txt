@@ -1,0 +1,39 @@
+<!-- wp:paragraph -->
+<p>クリスマスライブ模様となります。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>当日(12/20)は、当初、風もなく、日も差して穏やかでしたが、ライブ開始と同時に天候が急変し、突風が吹き荒れる中、お買い物帰りのご家族等、沢山の方が足を止めていただき、演奏を楽しんでくださいました。寒い中、本当にありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000000030,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20201221_01.jpg" alt="" class="wp-image-1000000030"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>準備風景（この時は本当に暖かかったな～）</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000000031,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20201221_02.jpg" alt="" class="wp-image-1000000031"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>奏者全員による合奏風景（この時は突風が吹いて寒かったな～）</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>奏者全員による合奏動画（きよしこの夜、今日の日はさようなら）</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div class="ownd-link-card"><a href="https://drive.google.com/file/d/1N7LD-6WtYCOV_NOngrAPkMJ5JRk5xXxe/view?usp=sharing" target="_blank" rel="noopener"><img src="https://lh4.googleusercontent.com/dlondlGZTXNdzfXlLB9uAtMxoaqmwfIaCwv1BF2upuSWMQlYPkD42PCKPDhsnH6AHBA=w1200-h630-p" alt="" width="120" height="120" style="max-width:100%;height:auto"><strong>20201220_多摩ｾﾝﾀｰXmasライブ.mp4</strong><p>20201220_多摩ｾﾝﾀｰXmasライブ.mp4</p><p>drive.google.com</p></a></div>
+<!-- /wp:html -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>コロナ禍及び寒さ厳しい折、多摩市役所関係各位の皆々様方、またご観賞いただきました皆々様方、そして近隣住民の皆々様方、本当にありがとうございました。</p>
+<!-- /wp:paragraph -->

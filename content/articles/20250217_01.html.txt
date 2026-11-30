@@ -1,0 +1,12 @@
+<!-- wp:paragraph -->
+<p>　今日は、曇り空に、時折雨がパラ付く生憎の天気にも関わらず、「ふれあいサロンつくし野」関係各位の沢山の方々とご一緒に楽しいひと時を過ごさせていただきました。<br>
+　皆様の元気一杯の歌声に、私達もとても元気をいただきました。ありがとございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000060362,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20250217_01.png" alt="" class="wp-image-1000060362"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>「ふれあいサロンつくし野」関係各位の皆々様方、本日は本当にありがとうございました。</p>
+<!-- /wp:paragraph -->

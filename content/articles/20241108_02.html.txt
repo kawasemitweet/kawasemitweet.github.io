@@ -1,0 +1,30 @@
+<!-- wp:paragraph -->
+<p>　第18回町田市市民協働フェスティバル「まちカフェ！」において、下記日程で、町田市議会が行われている議場にて、マチ―ダ楽団様のオープニングアクトと致しまして、口笛演奏をさせていただくこととなりました。<br>
+　入場・観賞無料ですので、お時間許されます方は、町田市役所３Ｆ議場にお越し頂けましたら幸いです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>日時：2024.11.30(土)14:30～14:45（15分間）<br>
+場所：町田市役所３Ｆ 議場<br>
+主催：まちカフェ！実行委員会<br>
+共催：町田市市民部市民協働推進課<br>
+チケット：<a href="https://docs.google.com/forms/d/e/1FAIpQLSd_xj0bkoTtPDxjPA0akb6Z0bLXv7nfPR6kxDipcweinQedpg/viewform" target="_blank">予約専用ページ</a><span></span></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000060326,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20241108_02.png" alt="" class="wp-image-1000060326"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000060327,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20241108_03.png" alt="" class="wp-image-1000060327"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>＜まちカフェ！ＨＰ＞<a href="https://www.machicafe.tokyo/" target="_blank"><br>
+https://www.machicafe.tokyo/</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>#まちカフェ<br>
+#いいことふくらむまちだ</p>
+<!-- /wp:paragraph -->

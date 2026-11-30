@@ -1,0 +1,49 @@
+<!-- wp:paragraph -->
+<p>秋のミニライブ模様となります。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>当日(10/16)は、終始小雨が降る中でしたが、お買い物帰りのご家族等、沢山の方が足を止めていただき、演奏を楽しんでくださいました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>天候の悪い中、本当にありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000010065,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20211017_01.jpg" alt="" class="wp-image-1000010065"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000010066,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20211017_02.jpg" alt="" class="wp-image-1000010066"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000010067,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20211017_03.jpg" alt="" class="wp-image-1000010067"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>口笛演奏風景写真</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>口笛合奏(虫の声)動画<br>
+</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div class="ownd-link-card"><a href="https://drive.google.com/file/d/15ibWDgNz3m8R76lmoiL1w0nMsQI8JH-D/view?usp=sharing" target="_blank" rel="noopener"><img src="https://lh4.googleusercontent.com/TxVpslcKjvLKRMJpQcmyQtHRac6e3_ucfLTUyqMIDBcWRv_fDv90PaAnoppdLXrHjY4=w1200-h630-p" alt="" width="120" height="120" style="max-width:100%;height:auto"><strong>20211016_虫の声.mp4</strong><p>20211016_虫の声.mp4</p><p>drive.google.com</p></a></div>
+<!-- /wp:html -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>コロナ禍及び寒さ厳しい折、多摩市役所関係各位の皆々様方、またご観賞いただきました皆々様方、そして近隣住民の皆々様方、本当にありがとうございました。<br>
+</p>
+<!-- /wp:paragraph -->

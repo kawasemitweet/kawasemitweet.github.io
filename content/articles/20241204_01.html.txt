@@ -1,0 +1,7 @@
+<!-- wp:paragraph -->
+<p>多摩エリアの地域情報発信メディア『多摩っち』にて、１２月８日のＸｍａｓコンサート情報を掲載していただいております。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>リンク先：<a href="https://tama.media/1545" target="_blank">https://tama.media/1545</a></p>
+<!-- /wp:paragraph -->

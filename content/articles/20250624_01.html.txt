@@ -1,0 +1,9 @@
+<!-- wp:paragraph -->
+<p>　本日は、防災教室第２回目を開催いたしました。<br>
+　沢山の方々に受講いただき、楽しみながら防災スキルを習得していただくことができ、ありがとうございました。<br>
+　皆さん、とても真剣に座学講義および実技講習に取り組んでいただき、最後の質疑応答では、モールス信号のように指笛や口笛や紙笛を吹く際に、ＳＯＳだとすぐに相手がわかるように決めておけば良いのではないか等、前向きなご意見を沢山いただき、とても有意義な教室となりました。受講者の皆様、本当にお疲れ様でした。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000070390,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20250624_01.png" alt="" class="wp-image-1000070390"/></figure>
+<!-- /wp:image -->

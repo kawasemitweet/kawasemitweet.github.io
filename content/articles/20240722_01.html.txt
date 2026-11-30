@@ -1,0 +1,20 @@
+<!-- wp:paragraph -->
+<p>　今年６回目となります、ボランティア活動が決定致しました<br>
+　毎年、お世話になっております「デイサービス心和」様で口笛演奏によるボランティア活動をさせていただけることとなりました。「デイサービス心和」の皆様に楽しいひと時をお届けできたら幸いです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>＜概要＞<br>
+活動場所：デイサービス心和（町田市中町１丁目１２－８）<br>
+活動日時：2024.08.04(日)14:00～15:00<br>
+活動内容：「昭和歌謡」と「童謡」をメインに口部演奏させていただきます。<br>
+活動主旨：口笛演奏で皆様に楽しいひと時をお届けする(したい)こと。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000050304,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20240722_01.png" alt="" class="wp-image-1000050304"/></figure>
+<!-- /wp:image -->

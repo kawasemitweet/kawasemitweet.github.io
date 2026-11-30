@@ -1,0 +1,31 @@
+<!-- wp:paragraph -->
+<p>　これまでコロナ禍でボランティアの活動ができておりませんでしたが、緊急事態宣言も解除され、「デイサービス心和」様で口笛演奏によるボランティア活動をさせていただけることとなりました。「デイサービス心和」の皆様に楽しいひと時をお届けできたら幸いです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>＜概要＞</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>活動場所：デイサービス心和（町田市中町１丁目１２－８）</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>活動日時：2021.11.28(日)14:00～15:00</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>活動内容：「昭和歌謡」と「童謡」をメインに口部演奏させていただきます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>活動主旨：口笛演奏で皆様に楽しいひと時をお届けする(したい)こと。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000010076,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20211107_01.jpg" alt="" class="wp-image-1000010076"/></figure>
+<!-- /wp:image -->
