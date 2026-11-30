@@ -1,0 +1,25 @@
+<!-- wp:paragraph -->
+<p>　11/3(祝･木)に、忠生中央町内会主催の「秋まつり」にご招待いただき演奏させていただくこととなりました。忠生中央町内会並びにご来場の皆様に楽しいひと時をお届けできたら幸いです。<br>
+</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>【忠生中央町内会様作成ﾊﾟﾝﾌﾚｯﾄ】</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000020155,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20221010_01.png" alt="" class="wp-image-1000020155"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>＜概要＞<br>
+主催：忠生中央町内会<br>
+場所：「ひかり療育園」内ホール（東京都町田市忠生３丁目６−２）<br>
+時間：10時～11時<br>
+ｺﾝｻｰﾄ内容：昭和演歌や童謡やアニメソングをメインに口部演奏や鳥の鳴き真似の声帯模写や口笛教室や腹話術等をさせていただきます。<br>
+活動主旨 ：忠生中央町内地域に暮らす高齢者や障がい者、子育て中の親子など誰もが気軽に参加頂き、口笛ｺﾝｻｰﾄを通しての交流により、地域の人同士のつながりを深めていただけるよう、楽しいひと時をお届けする(したい)こと。</p>
+<!-- /wp:paragraph -->

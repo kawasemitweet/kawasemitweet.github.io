@@ -1,0 +1,15 @@
+<!-- wp:paragraph -->
+<p>8/16　「キンダーパーティーpresents 町田夏祭り」のステージに、上部組織「口笛サークルオオルリ」とともに「カワセミツイート」メンバーも出演させていただきます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000000004,"sizeSlug":"large","align":"center"} -->
+<figure class="wp-block-image aligncenter size-large"><img src="../assets/images/articles/20200810_01.jpg" alt="" class="wp-image-1000000004"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>出演は、8/16　14:45～15:15を予定しております。お時間の許される方は是非見学にお越しください。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000000005,"sizeSlug":"large","align":"center"} -->
+<figure class="wp-block-image aligncenter size-large"><img src="../assets/images/articles/20200810_02.jpg" alt="" class="wp-image-1000000005"/></figure>
+<!-- /wp:image -->

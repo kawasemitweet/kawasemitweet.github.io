@@ -1,0 +1,31 @@
+<!-- wp:heading {"level":3,"style":{"typography":{"textAlign":"left"}}} -->
+<h3 class="wp-block-heading has-text-align-left"><strong>【見学申込書】</strong></h3>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">　<span style="text-decoration:underline"><a href="https://drive.google.com/file/d/1ABFrDlYh_IakshGntLtZjrjtWo24anFc/view?usp=drive_link" target="_blank">様式ダウンロード</a></span></h4>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading"><strong>【入会申込書】</strong></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>　<a href="https://drive.google.com/file/d/1yFhbmHsnfFHbVDQeY5QN2ocGH_s5Zukx/view?usp=sharing" target="_blank"><strong><span style="text-decoration:underline">様式ダウンロード</span></strong></a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading"><strong>【退会届】</strong></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>　<a href="https://drive.google.com/file/d/1ARvP08swpCl9E5Mt3XPLvW1Bicw6joUp/view?usp=sharing" target="_blank"><strong><span style="text-decoration:underline">様式ダウンロード</span></strong></a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading"><strong>【休会届】</strong></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><strong>　<a href="https://drive.google.com/file/d/1LL8hNTgjzpvVR0WIpEKEws7XCTBS5kFV/view?usp=sharing" target="_blank"><span style="text-decoration:underline">様式ダウンロード</span></a></strong></p>
+<!-- /wp:paragraph -->

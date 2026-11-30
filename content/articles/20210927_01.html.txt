@@ -1,0 +1,40 @@
+<!-- wp:paragraph -->
+<p>　10月16日(土)11時～15時30分において、多摩センター 三角広場「野外ステージ」を借りて、秋の野外ミニライブを開催する運びとなりました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>70分公演を3回予定(内容は同じ)しており、お時間の都合が合う時間帯でお越しいただけたら幸いです。皆様のご来場を心よりお待ちしております。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>・第一回公演 11:00～12:10</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>・第二回公演 12:40～13:50</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>・第三回公演 14:20～15:30</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000010061,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20210927_01.jpg" alt="" class="wp-image-1000010061"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>【昨年の演奏風景】</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><br>
+</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>＜開催の主旨＞</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>コロナ禍において、屋内施設での練習の成果発表の場や社会福祉への貢献の場（デイサービス施設等でのボランティア活動）が制限されているため、3密を避け多摩市管理下の屋外施設(多摩センター三角広場)をお借りして、市内外の方達と、口笛演奏を通じて交流を図り、街の活性化に寄与する。</p>
+<!-- /wp:paragraph -->

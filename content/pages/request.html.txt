@@ -1,0 +1,74 @@
+<!-- wp:heading -->
+<h2 class="wp-block-heading"><strong><span style="text-decoration:underline">ボランティアの依頼</span></strong></h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>各施設等に出向いて、口笛を使った演奏等のボランティア活動をさせていただきます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>ご依頼される方は、下記フォームに必要事項を明記しご依頼ください。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>１週間以内に返信(ご連絡)させていただきます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading"><strong><span style="text-decoration:underline">サークルメンバーの募集</span></strong></h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>私たちと一緒に口笛によるボランティア活動をしませんか。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>口笛とボランティアに興味のある方であれば老若男女問わず随時募集しております。また、口笛が吹けない方やあまり鳴らないといった方へも指導を行っておりますのでお気軽に先ずは見学にお越しください。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>口笛は、小顔効果やしわ・たるみの予防や便秘改善、ストレス発散等、様々な効果も報告されております。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>見学ご希望の方は、下記フォームに必要事項を明記しご応募ください。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>１週間以内に返信(ご連絡)させていただきます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　　<span style="text-decoration:underline">※</span>町田市在住又は在勤又は在学の方、大歓迎。市外の方もお気軽に(^.^)</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading"><strong><span style="text-decoration:underline">ＴＶマスコミ等への出演依頼</span></strong></h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>ＴＶマスコミ等への出演依頼は、下記フォームに必要事項を明記しご依頼ください。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>１週間以内に返信(ご連絡)させていただきます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<iframe src="https://ws.formzu.net/dist/S129487249/" style="height: 500px; max-width: 620px; width: 100%; border: 0;" onload="if (navigator.userAgent.toLowerCase().match(/iphone|ipad|macintosh/) !== null && formzuInitialLoad == true) this.scrollIntoView(true)"></iframe>
+<script>
+if (window.addEventListener) {
+   window.addEventListener( 'load', formzuInitialSetting, false );
+}
+else if (window.attachEvent) {
+   window.attachEvent( 'onload', formzuInitialSetting );
+}
+else {
+   window.onload = formzuInitialSetting;
+}
+function formzuInitialSetting() {
+   formzuInitialLoad = true;
+}
+</script>
+
+<!-- /wp:html -->

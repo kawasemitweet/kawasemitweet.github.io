@@ -1,0 +1,16 @@
+<!-- wp:paragraph -->
+<p>　本日は、八王子市南大沢文化会館様主催の「ロビーコンサート」で、口笛演奏をさせていただき、近隣住民の方々と交流を図り、とても楽しいひと時を過ごすことができました。本当にありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000030175,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20230109_01.jpg" alt="" class="wp-image-1000030175"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000030176,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20230109_02.jpg" alt="" class="wp-image-1000030176"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>南大沢文化会館様、またご観賞いただきました皆々様方、本当にありがとうございました。<br>
+</p>
+<!-- /wp:paragraph -->

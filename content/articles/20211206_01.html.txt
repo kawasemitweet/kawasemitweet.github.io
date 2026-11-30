@@ -1,0 +1,7 @@
+<!-- wp:paragraph -->
+<p>１２月１８日(土)に開催させていただきます、多摩センター三角広場でのクリスマスライブについて、詳細情報をUp致します。楽しみにお待ちいただいております皆様、当日は皆様に楽しんで頂けるよう頑張りますので、暖かい声援をいただけますと幸いです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000010088,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20211206_01.jpg" alt="" class="wp-image-1000010088"/></figure>
+<!-- /wp:image -->

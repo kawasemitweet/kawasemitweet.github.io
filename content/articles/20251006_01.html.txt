@@ -1,0 +1,21 @@
+<!-- wp:paragraph -->
+<p>　初日(10/4)は雨が降ったり止んだりの生憎の空模様にも関わらず、多くの方々が足を止めてご観覧下さいました。<br>
+　また、２日目(10/5)は曇り空で過ごしやすいお天気ということもあり、沢山の方々が行楽・観光にお越しになっており、ご観覧下さいました。ありがとうございました。<br>
+　そして、ゲストの早稲田大学公認口笛サークルことリップ様、お散歩にしやん様にも、一緒に盛り上げて頂きました。ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>※この演奏会模様は、10/11、10/12とJCOM 11Ch ジモトトピックスで放送されますので、是非、ご覧いただけましたら幸いです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000080429,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20251006_01.png" alt="" class="wp-image-1000080429"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000080430,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20251006_02.png" alt="" class="wp-image-1000080430"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>　宮ケ瀬水の郷観光協同組合様、清川観光協会様、ヨネザワ楽器様、旅館みはるの皆様、またご観賞いただきました皆々様方、本当にありがとうございました。</p>
+<!-- /wp:paragraph -->

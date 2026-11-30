@@ -1,0 +1,16 @@
+<!-- wp:paragraph -->
+<p>1月9日(祝･月)12:15～12:45において、南大沢文化会館にて、ロビーコンサートを開催させていただきます。<br>
+</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000030173,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20221224_01.jpg" alt="" class="wp-image-1000030173"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>＜開催の主旨＞</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　八王子市管理下の屋内施設(南大沢文化会館)のロビーをお借りして、市内外の方達と、口笛演奏を通じて交流を図り、街の活性化に寄与する。</p>
+<!-- /wp:paragraph -->
