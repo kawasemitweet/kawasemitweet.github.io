@@ -3,7 +3,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-変更テスト
+<p>変更テスト</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
