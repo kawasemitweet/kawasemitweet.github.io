@@ -1,0 +1,23 @@
+<!-- wp:paragraph -->
+<p>町田春まつり　口笛演奏にて出演して参りました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>今日(4/23)は、とてもお天気が良く、晴天の中、お子様の大好きなアニメソングや子供の日に因んだ童謡など、無事15曲を口笛演奏させていただき、ご来場いただいた多くの方々に聴いていただき、楽しんでいただくことができました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>キンダーパーティー開催事務局の皆様及び関係各位の皆々様方、大変お世話になりました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000020110,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20220423_01.jpg" alt="" class="wp-image-1000020110"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000020111,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20220423_02.jpg" alt="" class="wp-image-1000020111"/></figure>
+<!-- /wp:image -->

@@ -1,0 +1,37 @@
+<!-- wp:paragraph -->
+<p>　昨日(4/23)は、本番のプログラムに沿った形でリハーサルを行い、入退場方法の確認や各自のステージ上の位置確認等、円滑に時間通りに進行できるよう問題点を洗い出し、改善することができました。<br>
+</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><br>
+</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000030202,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20230424_01.jpg" alt="" class="wp-image-1000030202"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>【チケット】<a href="https://kawasemitweet2023.peatix.com/" target="_blank">https://kawasemitweet2023.peatix.com/</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>【開催場所】<a href="https://machida-shibahiro.jp/2023/04/23/2023%e5%b9%b45%e6%9c%885%e6%97%a5%e9%87%91%e3%83%bb%e7%a5%9d%e3%80%90%e5%8f%a3%e7%ac%9b%e3%82%b3%e3%83%b3%e3%82%b5%e3%83%bc%e3%83%88%e3%80%91%e3%81%8c%e9%96%8b%e5%82%ac%e3%81%95%e3%82%8c%e3%81%be/" target="_blank">町田シバヒロ</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>【クラウドファンディング】<a href="https://camp-fire.jp/projects/view/660261" target="_blank">https://camp-fire.jp/projects/view/660261</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>【サークルメンバー募集】<a href="https://activo.jp/articles/86567" target="_blank">https://activo.jp/articles/86567</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　　　　　　　　　　　　<a href="https://jmty.jp/tokyo/com-npo/article-z9cwn" target="_blank">https://jmty.jp/tokyo/com-npo/article-z9cwn</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>【カワセミツイートＨＰ】<a href="../index.html" target="_blank">https://kawasemitweet.localinfo.jp/</a></p>
+<!-- /wp:paragraph -->

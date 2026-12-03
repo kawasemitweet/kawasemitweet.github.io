@@ -1,0 +1,19 @@
+<!-- wp:paragraph -->
+<p>　昨日、福島県西白河郡の白河文化交流館において、プロの口笛奏者や、その生徒さんや当サークルと同じ口笛サークルの方等、口笛に関係のある方々が一堂に会した口笛コンサートに参加し、当サークルも２曲演奏させていただきました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000040243,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20231023_01.png" alt="" class="wp-image-1000040243"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>　全国の口笛奏者の素晴らしい演奏を聴けて、とても勉強になりました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　また情報交換・交流もさせていただき、大変貴重な1日を過ごさせていただきました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　実行委員の方々、関係各位の皆様、本当にありがとうございました。</p>
+<!-- /wp:paragraph -->

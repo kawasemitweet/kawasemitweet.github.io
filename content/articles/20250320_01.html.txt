@@ -1,0 +1,52 @@
+<!-- wp:paragraph -->
+<p>町田シバヒロにて、サークル結成５周年を記念して、口笛コンサートを開催いたします。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>日時：2025年5月6日（火･祝）　※入替り制<br>
+　　　1部：10:30開場 / 11:00開演（13:00終演予定）<br>
+　　　2部：13:30開場 / 14:00開演（16:00終演予定）<br>
+　　　※各部は同じプログラムを予定</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>会場：町田シバヒロ</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>出演者：町田ボランティアサークル「カワセミツイート」<br>
+　　　　大学口笛サークル、口笛世界大会入賞者、口笛功労者　等<br>
+　　　　※詳細は、パンフレット参照</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>主催：町田ボランティアサークル「カワセミツイート」</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>＜開催の主旨＞<br>
+　活気あふれる地域社会を目指し、野外での口笛演奏を通じて、少しでも多くの方々に笑顔と元気を届けたい。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000060364,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20250320_01.png" alt="" class="wp-image-1000060364"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>【チケット】<br>
+　<a href="https://kawasemitweet2025.peatix.com/" target="_blank">https://kawasemitweet2025.peatix.com/</a>　　※チケット代：全席無料。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>【サークルメンバー募集 ※町田在住or町田在勤者】<br>
+　<a href="https://activo.jp/articles/86567" target="_blank">https://activo.jp/articles/86567</a><br>
+　<a href="https://jmty.jp/tokyo/com-npo/article-z9cwn" target="_blank">https://jmty.jp/tokyo/com-npo/article-z9cwn</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->

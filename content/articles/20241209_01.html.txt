@@ -1,0 +1,15 @@
+<!-- wp:paragraph -->
+<p>今年で5回目となりました、多摩センター三角広場でのクリスマスコンサートですが、昨日(12/8)は、午前中は風もなく、ポカポカ陽気でしたが、昼からは風が強くなり、お日様も陰り、とても寒い中でのコンサートなりました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　しかし、発足史上初の観覧いただいていた方から温かい缶コーヒーの差し入れをいただくなど、お買い物帰りのご家族等、沢山の方々が足を止め、演奏を楽しんでくださいました。皆様、本当にありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000060345,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20241209_01.png" alt="" class="wp-image-1000060345"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>多摩市役所関係各位の皆々様方、またご観賞いただきました皆々様方、そして近隣住民の皆々様方、本当にありがとうございました。</p>
+<!-- /wp:paragraph -->

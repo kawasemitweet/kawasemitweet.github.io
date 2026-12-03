@@ -1,0 +1,12 @@
+<!-- wp:paragraph -->
+<p>　今日は、「小山田高齢者在宅サービスセンター」様にて口笛演奏をさせていただきました。<br>
+　生憎、天気は雨模様でしたが、センター内は活気に溢れ、皆さま元気一杯に歌ってくださいました。最後にはアンコールまでいただき、「プロのコンサートを聴きにきているようだ！」と、とても喜んでいただきました。一緒に楽しいひと時を過ごさせていただき、ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000080434,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20251022_01.png" alt="" class="wp-image-1000080434"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>「小山田高齢者在宅サービスセンター」関係者の皆々様方、本日は本当にありがとうございました。</p>
+<!-- /wp:paragraph -->

@@ -1,0 +1,163 @@
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading"><strong>沿革</strong></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>2019.12　有志によるボランティア活動(デイサービス)<br>
+2020.01　サークル結成、ＨＰ開設<br>
+2020.04　町田市ボランティアセンター団体登録<br>
+2020.08　初の練習会(町田市民フォーラム)<br>
+2020.09　初の野外での地域交流活動<br>
+2021.03　初の子供食堂でのボランティア活動<br>
+2021.04　町田市生涯学習ボランティアバンク登録<br>
+2021.11　初のデイサービスでのボランティア活動<br>
+2022.01　初の老人ホームでのボランティア活動<br>
+2022.06　初のふれあいサロンでの地域交流活動<br>
+2022.10　口笛世界大会 合奏部門 本選出場(入賞外)<br>
+2022.11　初の町内会祭りでの地域交流活動<br>
+2023.06　初の障がい者支援施設での地域交流活動<br>
+2023.07　初の保育園でのボランティア活動<br>
+2023.07　レベル•志向性により２クラス分け(1部:上級•音楽性重視、2部:初中級•愉しみ重視)<br>
+2024.02　初の子どもセンターでのボランティア活動<br>
+2024.06　口笛世界大会 合奏部門 本選出場(準優勝)<br>
+2024.08　初の社会見学（少年院での少年矯正教育参観）<br>
+2024.08　初のボランティア活動のメディア(NHK公式HP)掲載<br>
+2024.09　初の地域交流活動のメディア(JCOM)放送<br>
+2024.11　初の児童発達支援サービス(放課後デイ)でのボランティア活動<br>
+2024.11　初の幼稚園でのボランティア活動<br>
+2024.11　初の市議会　議場での地域交流活動<br>
+2025.06　初の防災教室開催　地域貢献活動<br>
+2025.06　初の募金活動<br>
+2025.07　サークルマスコットキャラクター誕生『カワセミン』<br>
+2025.07　初のグループホームでのボランティア活動<br>
+2025.08　初の1日同一施設(老人ホーム)での４回公演(200人規模施設)ボランティア活動<br>
+2025.08　初の依存症専門医療機関でのボランティア活動<br>
+2025.09　サークルイメージソング『カワセミツイート』完成<br>
+2025.12　初の認知症友の会でのボランティア活動<br>
+2025.12　初の寄付</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"style":{"typography":{"textAlign":"left"}}} -->
+<h3 class="wp-block-heading has-text-align-left">サークル詳細</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>・結成(発足) ：2020年より本格的に活動開始</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>・サークル名：カワセミツイート</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>・メンバ構成：18人（20代～80代　男:9 女:9）※2026.5.5時点</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>・名前の由来：町田市の鳥が“カワセミ”であり、カワセミのように、美しく、そしてきれいな鳴き声(ツイート)をいつも奏でられるようにとの想いから「カワセミツイート」と命名しました。 </p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">活動実績</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><span style="text-decoration:underline"><strong>・ボランティア</strong></span>：年間６回以上 目標<br>
+２０２５年実績　１１回<br>
+２０２４年実績　　８回<br>
+２０２３年実績　　６回（コロナ影響(小)による）<br>
+２０２２年実績　　３回（コロナ影響(中)による）<br>
+２０２１年実績　　３回（コロナ影響(中)による）<br>
+２０２０年実績　　０回（コロナ影響(大)による）<br>
+<span style="text-decoration:underline"><strong>・サークル　　</strong></span>：練習会 毎月１回以上 目標　地域社会交流 年間６回以上 目標<br>
+２０２５年実績　３４回（練習会：２５回　公園等での地域社会交流：９回）<br>
+２０２４年実績　３８回（練習会：３１回　公園等での地域社会交流：７回）<br>
+２０２３年実績　３０回（練習会：２３回　公園等での地域社会交流：７回）<br>
+２０２２年実績　２６回（練習会：１７回　公園等での地域社会交流：９回）<br>
+２０２１年実績　２３回（練習会：１７回　公園等での地域社会交流：６回）<br>
+２０２０年実績　１５回（練習会：１０回　公園等での地域社会交流：５回）</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">活動区域</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>・町田市近隣市区町村</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>※遠隔地の場合は、ご相談下さい。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">活動施設</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><strong><span style="text-decoration:underline">・ボランティア</span></strong>：高齢者(介護施設)、障害者(支援施設)、児童(養護施設)、学童保育 等</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><span style="text-decoration:underline"><strong>・サークル　　</strong></span>：町田市近隣市区町村施設、スーパー(ロビーコンサート)、ライブハウス 等</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">活動費用</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><strong><span style="text-decoration:underline">・ボランティア</span></strong>：無償</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><span style="text-decoration:underline"><strong>・サークル　　</strong></span>：年会費　6,000円/人<br>
+　　　～2023年：年会費　　　無料　（クラウドファンディング等利用）<br>
+　　　2024年～：年会費　3,000円/人（健全(自立)運営スタート）<br>
+　　　2026年～：年会費　6,000円/人（赤字化による年会費用見直し）<br>
+　　※年会費は、イベント参加費や音響その他機材費やメンテナンス費や諸経費等、維持運営のために使われます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">活動内容</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><strong><span style="text-decoration:underline">・ボランティア</span></strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>  1．口笛の種類実演：唇笛、歯笛、舌笛、指笛</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>  2．口笛の音量実演：10～110dB（人の会話：60dB）</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>  3．口笛の音域実演：３オクターブ(Ｂ４～Ｂ７)</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>  4．鳥の鳴き声実演：10種類程度の鳴き声</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>  5．アカペラ演奏：口笛のみでの演奏</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>  6．オルゴール演奏：手回しオルゴールを用いて演奏</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>  7．音源演奏：カラオケ音源を用いて演奏</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong><span style="text-decoration:underline">・サークル</span></strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>無料公共施設での口笛練習会や有料施設(ライブハウス、多目的ホール等)での発表会・コンサート 等</p>
+<!-- /wp:paragraph -->

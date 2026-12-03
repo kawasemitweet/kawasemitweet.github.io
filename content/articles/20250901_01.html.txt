@@ -1,0 +1,18 @@
+<!-- wp:paragraph -->
+<p>　今年は活発にボランティア活動が出来ており、なんと７回目のボランティア活動が決定致しました。<br>
+　今年の２月にも活動させていただきました、デイサービス「ケアパートナー町田南」様で、また口笛演奏によるボランティア活動をさせていただけることとなりました。<br>
+　２月開催時以上に「ケアパートナー町田南」の皆様と楽しいひと時をお届けできたら幸いです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>＜概要＞<br>
+活動場所：ケアパートナー町田南<br>
+　　　　　（東京都町田市南つくし野2-8-1）<br>
+活動日時：2025.9.9(火)14:00～14:40<br>
+活動内容：「昭和歌謡」や「童謡」等をメインに口部演奏をさせていただきます。<br>
+活動主旨：口笛演奏で皆様に楽しいひと時をお届けする(したい)こと。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000070414,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20250901_01.png" alt="" class="wp-image-1000070414"/></figure>
+<!-- /wp:image -->

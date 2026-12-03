@@ -1,0 +1,27 @@
+<!-- wp:paragraph -->
+<p>　今年、開催いたしました「防災教室」において、募金を募り、その募金額を昨日(12/17)、下記2か所へ、寄付して参りましたのでご報告させていただきます。<br>
+　ご寄付いただきました皆様、ご協力ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>＜募金額＞<br>
+8/11：1,600円<br>
+6/24：1,100円<br>
+6/14：2,960円<br>
+---------------<br>
+合計　5,660円</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>＜寄付先＞<br>
+・町田市福祉総務課(能登半島地震災害義援金)　寄付金額：2,830円<br>
+・町田市社会福祉協議会(ﾎﾞﾗﾝﾃｨｱ推進事業)　　&nbsp; 寄付金額：2,830円</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000080446,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20251218_01.png" alt="" class="wp-image-1000080446"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000080447,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20251218_02.png" alt="" class="wp-image-1000080447"/></figure>
+<!-- /wp:image -->
