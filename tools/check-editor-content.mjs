@@ -13,9 +13,13 @@ const editablePath = /^(?:content\/(?:pages|articles)\/.*\.html\.txt|templates\/
 const violations = [];
 
 function structure(source) {
-  const tokens = source.match(/<!--[\s\S]*?-->|<![^>]*>|<\?[^>]*>|<[^>]*>|[^<]+|</g) ?? [];
+  // Script and style contents are raw text in HTML. Treat each entire block as
+  // structure so edits to executable code or CSS cannot pass as prose edits.
+  // An unclosed block protects the remainder of the file as well.
+  const tokens = source.match(/<!--[\s\S]*?-->|<![^>]*>|<\?[^>]*>|<(script|style)\b[^>]*>(?:[\s\S]*?<\/\1\s*>|[\s\S]*$)|<[^>]*>|[^<]+|</gi) ?? [];
   return tokens.filter((token) => {
     if (!token.startsWith('<')) return false; // Text may be edited freely.
+    if (/^<(?:script|style)\b/i.test(token)) return true;
     if (/^<br\s*\/?>$/i.test(token)) return false; // Screen line breaks may be added or removed.
     return true;
   }).join('');
