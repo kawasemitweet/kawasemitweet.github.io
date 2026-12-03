@@ -51,13 +51,12 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>１週間以内に返信(ご連絡)させていただきます。</p>
+<p>１週間以内に返信(ご連絡)させていただきます。変更テスト</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:html -->
 <iframe src="https://ws.formzu.net/dist/S129487249/" style="height: 500px; max-width: 620px; width: 100%; border: 0;" onload="if (navigator.userAgent.toLowerCase().match(/iphone|ipad|macintosh/) !== null && formzuInitialLoad == true) this.scrollIntoView(true)"></iframe>
 <script>
-変更テスト
 if (window.addEventListener) {
    window.addEventListener( 'load', formzuInitialSetting, false );
 }
