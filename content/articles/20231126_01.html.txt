@@ -1,0 +1,15 @@
+<!-- wp:paragraph -->
+<p>昨日は、年に1度のサークル発表会を開催いたしました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>今年はメンバーも増えて、1部、2部に分かれ初めての発表会でしたが、みな、日ごろの成果を十二分に発揮して頑張りました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>ゲストとして、昨年の口笛世界大会個人の部３位入賞者の海老原様にもお越しいただき、色々とアドバイスをしていただき、また演奏も披露していただきました。本当にありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000040247,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20231126_01.png" alt="" class="wp-image-1000040247"/></figure>
+<!-- /wp:image -->

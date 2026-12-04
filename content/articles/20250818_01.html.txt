@@ -1,0 +1,17 @@
+<!-- wp:paragraph -->
+<p>　今年６回目となります、ボランティア活動が決定致しました。<br>
+　依存症専門医療機関「よしの病院」様の夏祭りで、口笛演奏によるボランティア活動をさせていただけることとなりました。<br>
+　「よしの病院」の皆様に楽しいひと時をお届けできましたら幸いです。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000070408,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20250818_01.png" alt="" class="wp-image-1000070408"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>＜概要＞<br>
+活動場所：よしの病院（東京都町田市図師町2252番地）<br>
+活動日時：2025.8.29(金)13:30～14:30<br>
+活動内容：「昭和歌謡」や「童謡」等をメインに口部演奏をさせていただきます。<br>
+活動主旨：口笛演奏で皆様に楽しいひと時をお届けする(したい)こと。</p>
+<!-- /wp:paragraph -->

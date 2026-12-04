@@ -1,0 +1,20 @@
+<!-- wp:paragraph -->
+<p>町田市民フォーラム４Ｆフロアーの町田ボランティアセンター専用レターケースを利用させていただけることになりました(中央列の上から2段目)。中にはメンバー募集案内パンフ等を入れさせていただいておりますので、ご興味のある方はご自由に閲覧およびお持ち帰りください。<br>
+</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:image {"id":1000000035,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20210220_01.jpg" alt="" class="wp-image-1000000035"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000000036,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20210220_02.jpg" alt="" class="wp-image-1000000036"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000000037,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20210220_03.jpg" alt="" class="wp-image-1000000037"/></figure>
+<!-- /wp:image -->

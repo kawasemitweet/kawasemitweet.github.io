@@ -1,0 +1,35 @@
+<!-- wp:paragraph -->
+<p>子供の日コンサートのポスターと看板が完成いたしました。ご支援宜しくお願い致します。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>当日(5/5)、お時間の許されます方は、是非、ご観賞にお越しくださいませ。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000050277,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20240417_01.png" alt="" class="wp-image-1000050277"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>【チケット入手先】<br>
+<a href="https://kawasemitweet2024.peatix.com/" target="_blank" style="letter-spacing: 0.2px;">https://kawasemitweet2024.peatix.com/</a>　　※チケット代：全席無料。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>【クラウドファンディング】<br>
+<a href="https://camp-fire.jp/projects/view/746467" target="_blank" style="letter-spacing: 0.2px;">https://camp-fire.jp/projects/view/746467</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>【サークルメンバー募集】<br>
+<a href="https://activo.jp/articles/86567" target="_blank" style="letter-spacing: 0.2px;">https://activo.jp/articles/86567</a><br>
+<a href="https://jmty.jp/tokyo/com-npo/article-z9cwn" target="_blank" style="letter-spacing: 0.2px;">https://jmty.jp/tokyo/com-npo/article-z9cwn</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->

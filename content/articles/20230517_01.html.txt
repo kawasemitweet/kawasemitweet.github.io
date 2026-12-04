@@ -1,0 +1,24 @@
+<!-- wp:paragraph -->
+<p>　今日は、初夏を感じさせるような少し汗ばむ陽気の中、「グッドタイムホーム・調布」様にて口笛演奏をさせていただきました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>　初めてにも関わらず、皆様、温かく迎え入れていただき、最後には花束までいただき、とても楽しいひと時を一緒に過ごさせていただくことができました。ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000040212,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20230517_01.png" alt="" class="wp-image-1000040212"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000040213,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20230517_02.png" alt="" class="wp-image-1000040213"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000040214,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20230517_03.png" alt="" class="wp-image-1000040214"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>　「グッドタイムホーム・調布」関係者の皆々様方、本当にありがとうございました。<br>
+</p>
+<!-- /wp:paragraph -->

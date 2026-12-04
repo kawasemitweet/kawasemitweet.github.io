@@ -1,0 +1,37 @@
+<!-- wp:paragraph -->
+<p>当日(3/27)は、風もなく、春の穏やかな陽気に包まれた1日で、2部合奏や鳥の鳴き真似の声帯模写や口笛教室など、沢山のおむすび食堂関係の皆様や近隣住民の方々と口笛を通じて楽しい一時を過ごさせていただくことができました。本当にありがとうございました。<br>
+</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000000041,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20210327_01.jpg" alt="" class="wp-image-1000000041"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>＜口笛演奏会風景１＞</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000000042,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20210327_02.jpg" alt="" class="wp-image-1000000042"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>＜口笛演奏会風景２＞</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div class="ownd-link-card"><a href="https://drive.google.com/file/d/1wZzS9LAj3TYf3ScXPzXymUiH8mCf4iEK/view?usp=sharing" target="_blank" rel="noopener"><img src="https://lh3.googleusercontent.com/hOELlM3jyq3ByNq4nbqFp0DvhUx7nVS4ZMZQx4uNgaNPmikIuLvw_N_ClqdfU4YS2LM=w1200-h630-p" alt="" width="120" height="120" style="max-width:100%;height:auto"><strong>20210327_こども食堂(故郷).mp4</strong><p>20210327_こども食堂(故郷).mp4</p><p>drive.google.com</p></a></div>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>＜口笛演奏「故郷」二部合奏＞</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><br>
+</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>本日は、町田市こども食堂（おむすび食堂）関係者の皆々様方、また近隣住民の皆々様方、町田市社会福祉協議会職員の皆様、本当にありがとうございました。</p>
+<!-- /wp:paragraph -->

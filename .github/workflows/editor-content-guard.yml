@@ -1,0 +1,30 @@
+name: Check editor content changes
+
+on:
+  pull_request_target:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  editor-content-guard:
+    name: editor-content-guard
+    runs-on: ubuntu-latest
+    steps:
+      # pull_request_target uses the base branch's workflow. Only this trusted
+      # checkout is executed; the pull request head is fetched as data below.
+      - name: Check out base revision
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          fetch-depth: 0
+
+      - name: Check protected content structure
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          git fetch --no-tags origin "+refs/pull/${PR_NUMBER}/head:refs/remotes/pull/${PR_NUMBER}/head"
+          node tools/check-editor-content.mjs

@@ -1,0 +1,24 @@
+<!-- wp:paragraph -->
+<p>　今年２回目となります、ボランティア活動が決定致しました。<br>
+　今回は、「パナソニックエイジフリーケアセンター町田・デイサービス」様で口笛演奏によるボランティア活動をさせていただけることとなりました。「パナソニックエイジフリーケアセンター町田・デイサービス」の皆様に楽しいひと時をお届けできたら幸いです。<br>
+</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">＜概要＞</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>活動場所：パナソニックエイジフリーケアセンター町田・デイサービス<br>
+　　　　（町田市木曽西３ー２０－６　メディカルモールC区画）<br>
+活動日時：2023.2.26(日)13:30～14:30<br>
+活動内容：「昭和歌謡」と「演歌」と「童謡」をメインに口部演奏をさせていただきます。活動主旨：口笛演奏で皆様に楽しいひと時をお届けする(したい)こと。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000030182,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20230207_01.jpg" alt="" class="wp-image-1000030182"/></figure>
+<!-- /wp:image -->

@@ -1,0 +1,28 @@
+<!-- wp:paragraph -->
+<p>当日(11/20)は天気にも恵まれ、最高の紅葉を背景に宮ヶ瀬 屋外音楽イベント(宮ヶ瀬音の輪計画 Vol.14)に参加させていただきました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>観光で紅葉を観に来られた方々等、沢山の方々に足を止めて聴いていただき、ありがとうございました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>宮ヶ瀬音の輪実行委員会様、清川村を愛する有志の会様、ヨネザワ楽器イベント事業部様、宮ケ瀬水の郷商店街及び観光協同組合様、またご観賞いただきました皆々様方、本当にありがとうございました。<br>
+</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000010078,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20211121_01.png" alt="" class="wp-image-1000010078"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000010079,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20211121_02.png" alt="" class="wp-image-1000010079"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000010080,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20211121_03.png" alt="" class="wp-image-1000010080"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000010081,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20211121_04.png" alt="" class="wp-image-1000010081"/></figure>
+<!-- /wp:image -->

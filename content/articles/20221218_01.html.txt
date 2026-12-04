@@ -1,0 +1,63 @@
+<!-- wp:paragraph -->
+<p>　毎年、恒例で開催させていただいております、多摩センター三角広場でのクリスマスコンサートですが、当日(12/17)は、夕方から雨予報にもかかわらず、風もなく、穏やかな天候で、お買い物帰りのご家族等、多くの方々が足を止め、演奏を楽しんでくださいました。寒い中、本当にありがとうございました。<br>
+</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>動　画：4技法演奏（口笛、歯笛、舌笛、ﾊﾝﾄﾞﾌﾙｰﾄ）<br>
+演奏曲：あわてんぼうのサンタクロース<br>
+</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div class="ownd-link-card"><a href="https://drive.google.com/file/d/1L6qbtxm2ZTTFNtzdumyp_6NdzR0YuFHQ/view?usp=share_link" target="_blank" rel="noopener"><img src="../assets/images/articles/20221218_01.jpg" alt="" width="120" height="120" style="max-width:100%;height:auto"><strong>2022-12-17_あわてんぼうのサンタクロース.mp4</strong><p>2022-12-17_あわてんぼうのサンタクロース.mp4</p><p>drive.google.com</p></a></div>
+<!-- /wp:html -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:image {"id":1000030168,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20221218_02.png" alt="" class="wp-image-1000030168"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>演奏風景１</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000030169,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20221218_03.png" alt="" class="wp-image-1000030169"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>演奏風景２</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000030170,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20221218_04.png" alt="" class="wp-image-1000030170"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>演奏風景３</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000030171,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-m legacy-image-align-left"><img src="../assets/images/articles/20221218_05.png" alt="" class="wp-image-1000030171"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>演奏風景４</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>　寒さ厳しい折、多摩市役所関係各位の皆々様方、またご観賞いただきました皆々様方、そして近隣住民の皆々様方、本当にありがとうございました。<br>
+</p>
+<!-- /wp:paragraph -->

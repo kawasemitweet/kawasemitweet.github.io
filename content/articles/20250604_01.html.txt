@@ -1,0 +1,19 @@
+<!-- wp:paragraph -->
+<p>　町田市地域活動サポートオフィス様主催の「まちだ地域まるごとキャンパス」受け入れが決定致しました。<br>
+　1DAYプログラムと致しまして、「学生を対象にした防災教室」を開催させていただきます。<br>
+　ご興味のある方は、是非、詳細をご確認いただき、ご検討くださいませ。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>・参加対象：高校生・大学生・大学院生・専門学生等25歳以下の若者<br>
+・内容詳細：<a href="https://machida-support.or.jp/news/marucam2025/" target="_blank">https://machida-support.or.jp/news/marucam2025/</a><br>
+</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000070383,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20250604_01.png" alt="" class="wp-image-1000070383"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":1000070384,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20250604_02.png" alt="" class="wp-image-1000070384"/></figure>
+<!-- /wp:image -->

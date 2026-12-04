@@ -1,0 +1,16 @@
+<!-- wp:paragraph -->
+<p>　11月29日(日)13時～15時において、多摩センター 三角広場「野外ステージ」を借り切って、野外ライブを開催する運びとなりました。<br>
+</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":1000000024,"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20201117_01.jpg" alt="" class="wp-image-1000000024"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>＜開催の主旨＞</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>コロナ禍において、屋内施設での練習の成果発表の場や社会福祉への貢献の場（デイサービス施設等でのボランティア活動）が制限されているため、3密を避け多摩市管理下の屋外施設(多摩センター三角広場)を借り、市内外の方達と、口笛演奏を通じて交流を図り、街の活性化に寄与する。</p>
+<!-- /wp:paragraph -->
