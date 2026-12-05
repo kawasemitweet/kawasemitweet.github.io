@@ -36,15 +36,17 @@ blockquote { color: rgba(163, 52, 40, .7); border-left-color: var(--kw-primary);
 
 html { scroll-behavior: smooth; }
 .kw-keyvisual-image { background-image: url("../images/branding/homepage-key-visual.gif"); }
-.kw-social-links { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 20px; margin: 20px auto 28px; }
+.kw-social-links { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 20px; margin: 0 auto; }
 .home .page__keyvisual { border-bottom: 0; }
 .home .keyvisual__text { padding-bottom: 40px; }
 .home .keyvisual__title { margin: 0; }
 .home .page__main { padding-top: 40px; }
-.kw-home-activity__heading { margin: 0 0 24px; border: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.6; text-align: center; }
+.kw-home-activity__heading { margin: 0 0 2px; border: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.6; text-align: center; }
 .kw-social-link { display: inline-flex; align-items: center; justify-content: center; width: 56px; height: 56px; border-radius: 50%; transition: transform .15s ease; }
 .kw-social-link:hover { transform: translateY(-2px); }
 .kw-social-link img { display: block; width: 48px; height: 48px; }
+.kw-blog-link { color: inherit; font-size: 2rem; font-weight: 700; text-decoration: underline; transition: opacity .1s ease-out; }
+.kw-blog-link:hover { opacity: .4; }
 .kw-page-lead { max-width: 850px; margin: 0 auto 22px; color: var(--kw-muted); }
 .kw-status { margin: 20px auto; color: var(--kw-muted); text-align: center; }
 .kw-year-filter { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 20px 0 26px; }
