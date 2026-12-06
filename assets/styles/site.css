@@ -39,60 +39,15 @@ html { scroll-behavior: smooth; }
 .home .page__keyvisual { border-bottom: 0; }
 .home .keyvisual__text { padding-bottom: 88px; }
 .home .keyvisual__title { margin: 0; }
-.kw-page-lead { max-width: 850px; margin: 0 auto 22px; color: var(--kw-muted); }
 .kw-status { margin: 20px auto; color: var(--kw-muted); text-align: center; }
-.kw-year-filter { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 20px 0 26px; }
-.filter-button { border: 1px solid var(--kw-primary); background: transparent; color: var(--kw-primary); padding: 5px 12px; font: inherit; cursor: pointer; }
-.filter-button[aria-pressed="true"],.filter-button:hover { background: var(--kw-primary); color: #fff; }
-.kw-post-list { list-style: none; max-width: 900px; margin: 0 auto; padding: 0; }
-.kw-post-list > li + li { margin-top: 20px; }
-.kw-post-list > li.kw-post-list__year-start { margin-top: 0; }
-.kw-post-list .blog-item__img-inner > img { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; object-fit: cover; object-position: center; }
-.kw-back-link { display: inline-block; margin: 0 0 24px; color: var(--kw-primary); }
-.kw-back-link--bottom { display: block; width: min(900px, calc(100% - 40px)); margin: 20px auto 0; }
 .page__main--static .grid--title { padding-top: 0; }
-.page__main--blog-detail { padding-top: 80px; padding-bottom: 30px; }
-.kw-article,.kw-content { max-width: 900px; margin: 0 auto; }
-.page__main--blog-detail .blog-article__header { margin-bottom: 10px; }
-.page__main--blog-detail .blog-article__date { padding-bottom: 8px; border-bottom: 0; }
-.page__main--blog-detail .blog-article__title { margin: 10px 0 18px; }
-.page__main--blog-detail .blog-title__text { margin: 0; color: var(--kw-primary); font-size: 3.2rem; line-height: 1.4; overflow-wrap: anywhere; }
-.page__main--blog-detail .blog-body__item { margin-top: 22px; }
-.page__main--blog-detail .blog-body__item:first-child { margin-top: 0; }
-.page__main--blog-detail .blog-body__item p:first-child { margin-top: 0; }
-.page__main--blog-detail .blog-body__item p:last-child { margin-bottom: 0; }
-.page__main--blog-detail .blog-body__item figure { margin: 0; }
-.page__main--blog-detail .blog-body__item img { display: block; margin-right: auto; margin-left: auto; }
-.page__main--blog-detail .complementary--postPrevNext { max-width: 900px; margin: 20px auto 0; }
-.page__main--blog-detail .pager__list { display: flex; flex-wrap: nowrap; gap: 0; padding: 0; list-style: none; }
-.page__main--blog-detail .pager__item { flex: 0 0 50%; min-width: 0; overflow: hidden; border: 0; background: transparent; }
-.page__main--blog-detail .pager__item-inner { display: block; box-sizing: border-box; width: 100%; height: 100px; padding: 20px 24px; color: var(--kw-primary); }
-.page__main--blog-detail .pager__item--prev .pager__item-inner { padding-right: 24px; padding-left: 40px; }
-.page__main--blog-detail .pager__item--next .pager__item-inner { padding-right: 40px; padding-left: 24px; }
-.page__main--blog-detail .pager__item--prev:only-child { margin-right: auto; }
-.page__main--blog-detail .pager__item--next:only-child { margin-left: auto; }
-.page__main--blog-detail .pager__date { display: block; margin-bottom: 4px; color: var(--kw-muted); font-size: 1.2rem; }
-.page__main--blog-detail .pager__description { font-weight: 700; }
-.page__main--blog-detail .pager__label { display: block; margin-top: 5px; color: var(--kw-muted); font-size: 1.2rem; }
-.page__main--blog-detail .pager__item--bg .pager__item-inner,
-.page__main--blog-detail .pager__item--bg .pager__date,
-.page__main--blog-detail .pager__item--bg .pager__description { color: #fff; }
+.kw-content { max-width: 900px; margin: 0 auto; }
 .kw-post-body { overflow-wrap: anywhere; }
 .kw-post-body .wp-block-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: center; }
 .kw-post-body .wp-block-column { min-width: 0; }
 .kw-post-body .kw-youtube-embed { width: 100%; aspect-ratio: 16 / 9; overflow: hidden; background: #111; }
 .kw-post-body .kw-youtube-embed iframe { display: block; width: 100%; height: 100%; min-height: 0; border: 0; }
 .kw-post-body .ownd-link-card { height: 100%; background: #fff; }
-.page__main--blog-detail .kw-post-body .ownd-link-card { width: min(100%, 500px); margin: 0; }
-.page__main--blog-detail .kw-post-body figure.legacy-image-size-fit { width: 100%; }
-.page__main--blog-detail .kw-post-body figure.legacy-image-size-l { width: 75%; }
-.page__main--blog-detail .kw-post-body figure.legacy-image-size-m { width: 50%; }
-.page__main--blog-detail .kw-post-body figure.legacy-image-align-left { margin-right: auto; margin-left: 0; }
-.page__main--blog-detail .kw-post-body figure.legacy-image-align-center { margin-right: auto; margin-left: auto; }
-.page__main--blog-detail .kw-post-body figure.legacy-image-align-right { margin-right: 0; margin-left: auto; }
-.page__main--blog-detail .kw-post-body figure.legacy-image-size-fit img,
-.page__main--blog-detail .kw-post-body figure.legacy-image-size-l img,
-.page__main--blog-detail .kw-post-body figure.legacy-image-size-m img { width: 100%; }
 .kw-post-body .ownd-link-card > a {
   display: grid;
   grid-template-columns: minmax(120px, 160px) minmax(0, 1fr);
@@ -127,12 +82,6 @@ img { cursor: default !important; }
 
 @media (max-width: 800px) {
   .home .keyvisual__text { padding-bottom: 78px; }
-  .page__main--blog-detail { padding-top: 30px; padding-bottom: 20px; }
-  .page__main--blog-detail .blog-title__text { font-size: 2.2rem; line-height: 1.6; }
-  .page__main--blog-detail .blog-body__item { margin-top: 10px; }
-  .page__main--blog-detail .pager__item-inner { height: 72px; padding: 10px 15px 8px; }
-  .page__main--blog-detail .pager__item--prev .pager__item-inner { padding-left: 25px; }
-  .page__main--blog-detail .pager__item--next .pager__item-inner { padding-right: 25px; }
   .kw-post-body .wp-block-columns { grid-template-columns: 1fr; gap: 12px; }
   .kw-post-body .ownd-link-card > a { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto auto auto; gap: 8px; }
   .kw-post-body .ownd-link-card__image { grid-row: auto; width: 100%; }
