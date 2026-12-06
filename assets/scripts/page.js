@@ -73,6 +73,10 @@ function cleanPageContent(source) {
         if (!src || !src.startsWith('https:')) continue;
         element.src = src;
         element.title = node.getAttribute('title') || '埋め込みコンテンツ';
+        for (const property of ['width', 'height', 'maxWidth', 'border']) {
+          const value = node.style?.[property];
+          if (value && /^(?:\d+(?:\.\d+)?(?:px|%|em|rem)|none|0)$/.test(value)) element.style[property] = value;
+        }
         element.loading = 'lazy';
         element.referrerPolicy = 'strict-origin-when-cross-origin';
         element.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-popups allow-forms allow-top-navigation-by-user-activation');
@@ -116,6 +120,13 @@ function cleanPageContent(source) {
       section = [];
       sectionHeadingLevel = null;
       sections.push({ type: 'image', node });
+      continue;
+    }
+    if (node.nodeType === Node.ELEMENT_NODE && node.tagName === 'IFRAME') {
+      if (section.length) sections.push({ type: 'text', nodes: section });
+      section = [];
+      sectionHeadingLevel = null;
+      sections.push({ type: 'html', node });
       continue;
     }
     const headingLevel = node.nodeType === Node.ELEMENT_NODE && /^H[1-3]$/.test(node.tagName)
@@ -203,7 +214,18 @@ function cleanPageContent(source) {
     column.className = 'column js-column col1-1 col1-1--gtr-m';
     const outer = document.createElement('div');
     outer.className = 'block__outer';
-    if (block.type === 'image') {
+    if (block.type === 'html') {
+      const type = document.createElement('div');
+      type.className = 'block-type--html';
+      const mode = document.createElement('div');
+      mode.className = 'block-mode--not-main';
+      const htmlBlock = document.createElement('div');
+      htmlBlock.className = 'block u-clr-area';
+      htmlBlock.append(block.node);
+      mode.append(htmlBlock);
+      type.append(mode);
+      outer.append(type);
+    } else if (block.type === 'image') {
       const type = document.createElement('div');
       type.className = 'block-type--image';
       const mode = document.createElement('div');
