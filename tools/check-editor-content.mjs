@@ -9,7 +9,7 @@ if (!base || !head) {
 const files = execFileSync('git', ['diff', '--name-only', '-z', '--no-renames', base, head], {
   encoding: 'utf8',
 }).split('\0').filter(Boolean);
-const editablePath = /^(?:content\/(?:pages|articles)\/.*\.html\.txt|templates\/home\.html)$/;
+const editablePath = /^(?:content\/pages\/.*\.html\.txt|templates\/home\.html)$/;
 const violations = [];
 
 function structure(source) {

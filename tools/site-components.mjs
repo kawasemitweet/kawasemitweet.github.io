@@ -1,5 +1,6 @@
 const menuItems = [
   ['HOME', '{{ROOT}}index.html'],
+  ['ブログ', 'https://ameblo.jp/kawasemitweet/'],
   ['詳細', '{{ROOT}}pages/profile.html'],
   ['依頼', '{{ROOT}}pages/request.html'],
   ['予定', '{{ROOT}}pages/schedule.html'],

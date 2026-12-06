@@ -12,7 +12,7 @@ function pageSafeUrl(value) {
 function cleanPageContent(source) {
   const parsed = new DOMParser().parseFromString(source, 'text/html');
   const fragment = document.createDocumentFragment();
-  const savedLinkImages = new Map([['https://www.pf489.com/machida/img/imagemap_top.gif', '../assets/images/articles/20200822_01.gif']]);
+  const savedLinkImages = new Map([['https://www.pf489.com/machida/img/imagemap_top.gif', '../assets/images/links/machida-facility-reservation.gif']]);
   function copy(sourceNode, targetNode) {
     for (const node of sourceNode.childNodes) {
       if (node.nodeType === Node.TEXT_NODE) { targetNode.append(document.createTextNode(node.nodeValue)); continue; }

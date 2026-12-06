@@ -1,9 +1,0 @@
-<!-- wp:paragraph -->
-<p>&nbsp;昨日(8/20)は、とてもお天気が良く、晴天の中、お子様の大好きなアニメソングや童謡や腹話術などを交えながら口笛演奏をさせていただき、ご来場いただいた多くの方々に聴いていただき、楽しんでいただくことができました。<br>
-&nbsp;キンダーパーティー開催事務局の皆様及び関係各位の皆々様方、大変お世話になりました<br>
-ありがとうございました。</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:image {"id":1000040237,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20230821_01.png" alt="" class="wp-image-1000040237"/></figure>
-<!-- /wp:image -->
