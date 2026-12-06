@@ -35,7 +35,7 @@ blockquote { color: rgba(163, 52, 40, .7); border-left-color: var(--kw-primary);
 .u-acnt-bg-clr { background-color: var(--kw-primary); }
 
 html { scroll-behavior: smooth; }
-.kw-keyvisual-image { background-image: url("../images/branding/homepage-key-visual.gif"); }
+.kw-keyvisual-image { background-image: url("../images/homepage-key-visual.gif"); }
 .home .page__keyvisual { border-bottom: 0; }
 .home .keyvisual__text { padding-bottom: 88px; }
 .home .keyvisual__title { margin: 0; }
