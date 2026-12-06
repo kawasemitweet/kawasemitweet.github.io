@@ -1,9 +1,0 @@
-<!-- wp:paragraph -->
-<p>　本日(4/19)は、春の穏やかな陽気とあって、朝一番の演奏にも関わらず沢山の方々にご来場ご観覧いただきました。<br>
-　お子様の大好きなアニメソングや童謡などを口笛演奏させていただき、一緒に楽しませていただきました。　<br>
-　キンダーパーティー開催事務局の皆様及び関係各位の皆々様方、ご来場いただきご観賞いただきました皆々様方、本当にありがとうございました。</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:image {"id":1000070378,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20250419_01.png" alt="" class="wp-image-1000070378"/></figure>
-<!-- /wp:image -->

@@ -1,8 +1,0 @@
-<!-- wp:paragraph -->
-<p>　今年1年間の練習成果発表の場と致しまして、口笛発表会を開催いたします。<br>
-　今年は、会員数もかなり増え、いつもの「町田市民フォーラム第１学習室」から、200人まで収容できる「成瀬コミュニティセンターホール」に場所を移し開催いたします。お時間の許されます方は、ぜひ、足を運んでご観覧頂けましたら幸いです。</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:image {"id":1000080436,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20251101_01.jpg" alt="" class="wp-image-1000080436"/></figure>
-<!-- /wp:image -->

@@ -1,7 +1,0 @@
-<!-- wp:paragraph -->
-<p>ＮＨＫの公式ＨＰで、我がカワセミツイートを取上げて頂きました。</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>リンク先：<a href="https://www.nhk.or.jp/shutoken/yokohama/articles/101/009/96/" target="_blank">https://www.nhk.or.jp/shutoken/yokohama/articles/101/009/96/</a></p>
-<!-- /wp:paragraph -->

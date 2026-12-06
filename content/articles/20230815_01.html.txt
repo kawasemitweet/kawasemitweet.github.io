@@ -1,9 +1,0 @@
-<!-- wp:paragraph -->
-<p>　8/20(日)「キンダーパーティーpresents 町田夏祭り」のステージに出演させていただきます。<br>
-　出演は、8/20(日)16:50〜17:50(盆踊り大会前座)を予定しております。<br>
-　お時間の許される方は是非、足を運んで頂けたら幸いです。</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:image {"id":1000040235,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large legacy-image-size-fit legacy-image-align-left"><img src="../assets/images/articles/20230815_01.jpg" alt="" class="wp-image-1000040235"/></figure>
-<!-- /wp:image -->

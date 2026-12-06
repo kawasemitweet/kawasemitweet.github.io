@@ -1,9 +1,0 @@
-<!-- wp:paragraph -->
-<p>　本日(12/20)は、風はなく寒さもそれほどではありませんでしたが、小雨が降る足元の悪い中、朝一番の演奏にも関わらず沢山の方々にご来場ご観覧いただきました。<br>
-　アニメソングやXmasソングなどを口笛演奏させていただき、一緒に楽しませていただきました。<br>
-　成瀬高校活性化PJTの皆様及びTENT成瀬の皆様及び関係各位の皆々様、ご来場いただきご観賞いただきました皆々様方、本当にありがとうございました。</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:image {"id":1000080449,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20251220_01.png" alt="" class="wp-image-1000080449"/></figure>
-<!-- /wp:image -->

@@ -1,8 +1,0 @@
-<!-- wp:paragraph -->
-<p>　3/17(日)「キンダーパーティーpresents 町田春まつり」のステージに出演させていただきます。<br>
-　出演時間は、13:40〜14:15です。お時間の許されます方は是非、足を運んで頂けましたら幸いです。</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:image {"id":1000050269,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large legacy-image-size-l legacy-image-align-left"><img src="../assets/images/articles/20240305_01.png" alt="" class="wp-image-1000050269"/></figure>
-<!-- /wp:image -->
