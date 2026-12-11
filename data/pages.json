@@ -2,57 +2,41 @@
   {
     "filename": "goods-shop.html",
     "title": "グッズショップ",
-    "seoTitle": "カワセミンのグッズ販売 | カワセミツイート",
-    "description": "カワセミツイートのイメージキャラクター「カワセミン」のグッズを販売しています。SUZURIの公式ショップをご案内します。",
     "contentFile": "pages/goods-shop.html.txt"
   },
   {
     "filename": "forms.html",
     "title": "各種様式",
-    "seoTitle": "見学・入会・退会・休会の各種様式 | カワセミツイート",
-    "description": "カワセミツイートの見学申込書、入会申込書、退会届、休会届をダウンロードできます。",
     "contentFile": "pages/forms.html.txt"
   },
   {
     "filename": "links.html",
     "title": "ﾘﾝｸ",
-    "seoTitle": "町田市の関連団体・外部リンク | カワセミツイート",
-    "description": "カワセミツイートの登録先や関連団体、町田市の施設案内、活動紹介、SNSなどのリンクを掲載しています。",
     "contentFile": "pages/links.html.txt"
   },
   {
     "filename": "organizer.html",
     "title": "運営者情報",
-    "seoTitle": "運営者・メンバー紹介 | カワセミツイート",
-    "description": "町田市近隣で活動する口笛ボランティアサークル、カワセミツイートの運営者をご紹介します。",
     "contentFile": "pages/organizer.html.txt"
   },
   {
     "filename": "request.html",
     "title": "依頼",
-    "seoTitle": "口笛演奏ボランティアの依頼・メンバー募集 | カワセミツイート",
-    "description": "町田市近隣の施設や地域イベントでの口笛演奏ボランティア依頼と、サークルメンバー募集についてご案内します。",
     "contentFile": "pages/request.html.txt"
   },
   {
     "filename": "schedule.html",
     "title": "予定",
-    "seoTitle": "イベント予定・口笛練習会 | カワセミツイート",
-    "description": "カワセミツイートのボランティア演奏予定と、町田市民フォーラムなどで行う口笛練習会をご案内します。",
     "contentFile": "pages/schedule.html.txt"
   },
   {
     "filename": "activities.html",
     "title": "活動(例)",
-    "seoTitle": "口笛演奏・ボランティアの活動例 | カワセミツイート",
-    "description": "カワセミツイートが町田市近隣の施設や地域で行っている、口笛演奏とボランティアの活動例をご紹介します。",
     "contentFile": "pages/activities.html.txt"
   },
   {
     "filename": "profile.html",
     "title": "詳細",
-    "seoTitle": "活動内容・実績・活動地域 | カワセミツイート",
-    "description": "カワセミツイートの沿革、活動地域、口笛演奏ボランティアの内容や実績をご案内します。",
     "contentFile": "pages/profile.html.txt"
   }
 ]

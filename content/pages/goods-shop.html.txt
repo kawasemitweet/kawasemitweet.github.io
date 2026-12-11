@@ -11,7 +11,7 @@
 <!-- /wp:separator -->
 
 <!-- wp:image {"id":1000080473,"sizeSlug":"large","align":"center"} -->
-<figure class="wp-block-image aligncenter size-large"><img src="../assets/images/kawasemin-goods.png" alt="カワセミンのイラストをあしらったグッズ" class="wp-image-1000080473"/></figure>
+<figure class="wp-block-image aligncenter size-large"><img src="../assets/images/kawasemin-goods.png" alt="" class="wp-image-1000080473"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:separator -->
