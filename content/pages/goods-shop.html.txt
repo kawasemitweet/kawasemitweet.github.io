@@ -11,7 +11,7 @@
 <!-- /wp:separator -->
 
 <!-- wp:image {"id":1000080473,"sizeSlug":"large","align":"center"} -->
-<figure class="wp-block-image aligncenter size-large"><img src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/865468/0d98ce7876689e2c8b16d69b98b7dc7e_676ad150235670023fafa36a9c2d7e76.png" alt="" class="wp-image-1000080473"/></figure>
+<figure class="wp-block-image aligncenter size-large"><img src="../assets/images/kawasemin-goods.png" alt="" class="wp-image-1000080473"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:separator -->
