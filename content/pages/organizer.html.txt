@@ -1,5 +1,5 @@
 <!-- wp:image {"id":1000080477,"sizeSlug":"large","align":"center"} -->
-<figure class="wp-block-image aligncenter size-large"><img src="../assets/images/kawasemi-mark.png" alt="" class="wp-image-1000080477"/></figure>
+<figure class="wp-block-image aligncenter size-large"><img src="../assets/images/kawasemi-mark.png" alt="カワセミツイートのイメージキャラクターカワセミンのイラスト" class="wp-image-1000080477"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -19,9 +19,9 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":1000080478,"sizeSlug":"large","align":"center"} -->
-<figure class="wp-block-image aligncenter size-large"><img src="../assets/images/whistling-contest-2019.png" alt="" class="wp-image-1000080478"/></figure>
+<figure class="wp-block-image aligncenter size-large"><img src="../assets/images/whistling-contest-2019.png" alt="2019年のマスターズ・オブ・ミュージカル・ホイッスリング本選大会で演奏する代表者" class="wp-image-1000080478"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":1000080479,"sizeSlug":"large","align":"center"} -->
-<figure class="wp-block-image aligncenter size-large"><img src="../assets/images/kawasemi-mark.png" alt="" class="wp-image-1000080479"/></figure>
+<figure class="wp-block-image aligncenter size-large"><img src="../assets/images/kawasemi-mark.png" alt="カワセミツイートのイメージキャラクターカワセミンのイラスト" class="wp-image-1000080479"/></figure>
 <!-- /wp:image -->
