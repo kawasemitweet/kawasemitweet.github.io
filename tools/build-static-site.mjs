@@ -121,17 +121,6 @@ const injectSeo = (html, { title, description, canonical, image, type = 'website
   return withDescription.replace(/<\/head>/i, `  ${tags}\n</head>`);
 };
 const publicPages = pages;
-const pageDescriptions = {
-  'goods-shop.html': 'カワセミツイートのイメージキャラクター「カワセミン」のグッズ販売ページです。SUZURIのショップをご案内します。',
-  'forms.html': 'カワセミツイートの見学申込書、入会申込書、退会届、休会届をダウンロードできます。',
-  'links.html': 'カワセミツイートの登録先や関連団体、活動紹介、SNS・外部サイトへのリンクを掲載しています。',
-  'organizer.html': '町田市近隣で活動する口笛ボランティアサークル、カワセミツイートの運営者とメンバーをご紹介します。',
-  'request.html': '町田市近隣の施設・地域イベントでの口笛演奏ボランティア依頼と、サークルメンバー募集についてご案内します。',
-  'schedule.html': 'カワセミツイートのイベント予定と、町田市民フォーラムなどで行う口笛練習会についてご案内します。',
-  'activities.html': 'カワセミツイートが行う口笛演奏やボランティア活動の例を画像でご紹介します。',
-  'profile.html': 'カワセミツイートの沿革、活動地域、活動内容、依頼方法など、口笛ボランティアサークルの詳細をご案内します。',
-};
-
 const pageTemplate = fs.readFileSync(path.join(root, 'templates/pages/page.html'), 'utf8');
 for (const page of publicPages) {
   let html = pageTemplate
@@ -144,7 +133,8 @@ for (const page of publicPages) {
     html = html.replace(/<body\b([^>]*?)class="([^"]*)"/, (_, prefix, classes) => `<body${prefix}class="${classes} kw-page-links"`);
   }
   const pagePath = new URL(`pages/${filename}`, publicBase).href;
-  html = injectSeo(html, { title: `${page.title} | ${siteConfig.name}`, description: pageDescriptions[page.filename] || descriptionFor(page.contentHtml, page.title), canonical: pagePath, noindex: page.noindex });
+  const description = page.description || descriptionFor(page.contentHtml, page.title);
+  html = injectSeo(html, { title: `${page.title} | ${siteConfig.name}`, description, canonical: pagePath, noindex: page.noindex });
   fs.writeFileSync(path.join(site, 'pages', filename), html, 'utf8');
 }
 
@@ -161,10 +151,18 @@ const organizationSchema = {
     'https://www.facebook.com/kawasemitweet',
   ],
 };
+const websiteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: siteConfig.name,
+  url: publicBase,
+};
 const homeTemplate = fs.readFileSync(path.join(root, 'templates/home.html'), 'utf8')
-  .replace('{{ORGANIZATION_SCHEMA}}', () => `<script type="application/ld+json">${embedJson(organizationSchema)}</script>`);
+  .replace('{{ORGANIZATION_SCHEMA}}', () => `<script type="application/ld+json">${embedJson(organizationSchema)}</script>
+  <script type="application/ld+json">${embedJson(websiteSchema)}</script>`);
 const homeHtml = injectSeo(applySharedComponents(homeTemplate, '', siteConfig.name), {
-  title: siteConfig.name, description: siteConfig.description, canonical: homePath,
+  title: siteConfig.name, description: siteConfig.description,
+  canonical: homePath,
 });
 fs.writeFileSync(path.join(site, 'index.html'), homeHtml, 'utf8');
 const sitemapUrls = [homePath, ...publicPages.filter((page) => !page.noindex).map((page) => new URL(`pages/${page.filename}`, publicBase).href)];
