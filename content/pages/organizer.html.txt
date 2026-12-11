@@ -1,5 +1,5 @@
 <!-- wp:image {"id":1000080477,"sizeSlug":"large","align":"center"} -->
-<figure class="wp-block-image aligncenter size-large"><img src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/865468/1683695e1970a645ec5919ff4673fa60_5920a05d687a534c653c6826d81f49ee.png" alt="" class="wp-image-1000080477"/></figure>
+<figure class="wp-block-image aligncenter size-large"><img src="../assets/images/kawasemi-mark.png" alt="" class="wp-image-1000080477"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -19,9 +19,9 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":1000080478,"sizeSlug":"large","align":"center"} -->
-<figure class="wp-block-image aligncenter size-large"><img src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/865468/fb255a417e4e0f9faeddf1cfd65cf3b6_825a0f420a4e29315a33edf63bc07f9a.png" alt="" class="wp-image-1000080478"/></figure>
+<figure class="wp-block-image aligncenter size-large"><img src="../assets/images/whistling-contest-2019.png" alt="" class="wp-image-1000080478"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":1000080479,"sizeSlug":"large","align":"center"} -->
-<figure class="wp-block-image aligncenter size-large"><img src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/865468/f96c24c840c154a9b8ca22ac8a0e5131_57c46a2bd50db4fae34423e1540f896d.png" alt="" class="wp-image-1000080479"/></figure>
+<figure class="wp-block-image aligncenter size-large"><img src="../assets/images/kawasemi-mark.png" alt="" class="wp-image-1000080479"/></figure>
 <!-- /wp:image -->

@@ -1,5 +1,5 @@
 <!-- wp:image {"id":1000080484,"sizeSlug":"large","align":"center"} -->
-<figure class="wp-block-image aligncenter size-large"><img src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/865468/154596cdc7af9a95251edd6a5b04925d_e436a22d7fe479afbb5f0ff72fbb5cdc.jpg" alt="" class="wp-image-1000080484"/></figure>
+<figure class="wp-block-image aligncenter size-large"><img src="../assets/images/volunteer-activity-examples.jpg" alt="" class="wp-image-1000080484"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:separator -->
@@ -7,5 +7,5 @@
 <!-- /wp:separator -->
 
 <!-- wp:image {"id":1000080485,"sizeSlug":"large","align":"center"} -->
-<figure class="wp-block-image aligncenter size-large"><img src="https://cdn.amebaowndme.com/madrid-prd/madrid-web/images/sites/865468/512a809cb7169856ffc27b1b94e94584_36262aa798c0e3deb25f4123df6f48c1.jpg" alt="" class="wp-image-1000080485"/></figure>
+<figure class="wp-block-image aligncenter size-large"><img src="../assets/images/circle-activity-examples.jpg" alt="" class="wp-image-1000080485"/></figure>
 <!-- /wp:image -->
